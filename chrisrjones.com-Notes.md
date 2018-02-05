@@ -1,7 +1,5 @@
 # Table of Contetns
 
-# A collection of notes recorded while building chrisrjones.com
-
 ## Working in the rails console
 To find an article using the rails console
 ```ruby
@@ -16,6 +14,18 @@ rails console production
 To find out what ENV vars are set
 ```fish
 puts ENV.keys
+```
+
+## Troubleshooting PostgreSQL
+
+To test if local database connections can be made
+```fish
+psql -d postgres -U [mr_fancy_pants_user] -h localhost
+```
+
+To print the type of connection being made once inside the `psql` monitor
+```sql
+conninfo
 ```
 
 ## Working with migrations
