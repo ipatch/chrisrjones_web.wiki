@@ -13,6 +13,11 @@ To start the rails console in a production environment
 rails console production
 ```
 
+To find out what ENV vars are set
+```fish
+puts ENV.keys
+```
+
 ## Working with migrations
 To print the status of migrations, ie _UP_ or _DOWN_
 ```fish
