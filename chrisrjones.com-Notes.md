@@ -1,9 +1,16 @@
+# Table of Contetns
+
 # A collection of notes recorded while building chrisrjones.com
 
 ## Working in the rails console
 To find an article using the rails console
 ```ruby
 Article.find_by_slug(‘please-delete’)
+```
+
+To start the rails console in a production environment
+```fish
+rails console production
 ```
 
 ## Working with migrations
@@ -34,3 +41,6 @@ To allow / parse HTML tags in the body of a blog post
 
 ## Useful links
 * [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
+
+## TODO
+- [ ] create a TOC for this document
