@@ -25,7 +25,7 @@ psql -d postgres -U [mr_fancy_pants_user] -h localhost
 
 To print the type of connection being made once inside the `psql` monitor
 ```sql
-conninfo
+\conninfo
 ```
 
 ## Working with migrations
