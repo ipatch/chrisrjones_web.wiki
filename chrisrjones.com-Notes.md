@@ -16,6 +16,11 @@ To find out what ENV vars are set
 puts ENV.keys
 ```
 
+To print the details of a User model
+```rails
+User.find(1)
+```
+
 ## Troubleshooting PostgreSQL
 
 To test if local database connections can be made
