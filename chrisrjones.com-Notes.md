@@ -21,6 +21,14 @@ To print the details of a User model
 User.find(1)
 ```
 
+To change the value of a user via the rails console
+```ruby
+User.find(1)
+u = User.find(1)
+u.update :confirmed => "false"
+u.save
+```
+
 ## Troubleshooting PostgreSQL
 
 To test if local database connections can be made
