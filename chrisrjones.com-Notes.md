@@ -51,6 +51,10 @@ To roll back one migration
 bundle exec rake db:rollback STEP=1
 ```
 
+## Deploying with Capistrano
+### Useful Links
+* [Gist - Deploying with Capistrano](https://gist.github.com/eaconde/ecbc63d4ab4699fdd7fd)
+
 ## Working with `rake`
 To display a list of all `rake` tasks for a given project
 ```fish
