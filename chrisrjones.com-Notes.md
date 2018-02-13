@@ -3,6 +3,13 @@
 ## Deploying with Capistrano
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
 
+- When deploying using public key auth with ssh make and the following setting is true `forward_agent: true` be certain to make sure `ssh-agent` is running locally and your current pub key has been added to the agent.
+- Some useful commands to remember.
+```fish
+ssh-agent
+ssh-add ~/.ssh/id_rsa
+```
+
 ## Working in the rails console
 To find an article using the rails console
 ```ruby
