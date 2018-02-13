@@ -1,5 +1,8 @@
 # Table of Contetns
 
+## Deploying with Capistrano
+> ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
+
 ## Working in the rails console
 To find an article using the rails console
 ```ruby
