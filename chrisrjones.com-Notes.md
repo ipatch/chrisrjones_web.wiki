@@ -81,6 +81,12 @@ To allow / parse HTML tags in the body of a blog post
 
 > ⚠️ Cookies can only store 4K of data
 
+To kill a local rails server
+```fish
+lsof -wni tcp:3000
+kill -9 PID
+```
+
 ## Useful links
 * [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
