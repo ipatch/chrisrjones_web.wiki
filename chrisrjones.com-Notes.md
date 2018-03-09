@@ -74,6 +74,10 @@ To clear the log files
 ```fish
 bundle exec rake log:clear
 ```
+To print a list enviroment settings such as the JS runtime be used
+```fish
+rake about
+```
 
 ## Randoms
 To allow / parse HTML tags in the body of a blog post
