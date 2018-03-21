@@ -51,6 +51,16 @@ To print the type of connection being made once inside the `psql` monitor
 \conninfo
 ```
 
+### Postgresql - _restoring a DB from a `.sql` file_
+
+To restore a Postgresql database from a `.sql` file
+
+> Make sure the below command is run as the `postgres` user on the sytem
+
+```fish
+psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
+```
+
 ## Working with migrations
 To print the status of migrations, ie _UP_ or _DOWN_
 ```fish
