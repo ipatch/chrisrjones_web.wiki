@@ -44,6 +44,17 @@ When deploying an app using **RVM** in conjunction with Capistrano and using a v
 
 1. Make certain that both **RVM** and **asdf** are using the same version of Ruby to ease deployment.
 
+To status the environmet on a remote system using `rake about`
+
+1. Make certain `rvm` dirs are in the `PATH` and to preface commands with `bundle exec`
+2. Login with the appropiate user that is managing the deployed app, and intialize rvm if it hasn't been done already.
+
+```
+rvm use [MAJOR.MINOR.PATH]
+cd /path/to/app/
+bundle exec rake about
+```
+
 
 ### To make Capistrano work with SSH and public key forwarding
 
