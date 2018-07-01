@@ -34,7 +34,6 @@ To set the default Ruby version using rvm
 rvm --default use [MAJOR.MINOR.PATCH]
 ```
 
-
 ## Deploying with Capistrano
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
 
@@ -138,14 +137,18 @@ bundle exec rake db:rollback STEP=1
 
 ## Working with `rake`
 To display a list of all `rake` tasks for a given project
+
 ```fish
 bundle exec rake -T
 ```
 To clear the log files
+
 ```fish
 bundle exec rake log:clear
 ```
+
 To print a list enviroment settings such as the JS runtime be used
+
 ```fish
 rake about
 ```
@@ -153,12 +156,14 @@ rake about
 <a href="randoms"></a>
 
 ## Randoms
+
 To allow / parse HTML tags in the body of a blog post
 > use the `sanitize` method
 
 > ⚠️ Cookies can only store 4K of data
 
 To kill a local rails server
+
 ```fish
 lsof -wni tcp:3000
 kill -9 PID
