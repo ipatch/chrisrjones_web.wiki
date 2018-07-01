@@ -26,8 +26,26 @@ To verify **Node.js** has been setup properly, run the below command from the pr
 rake about
 ```
 
+## Working with [`rvm`](https://rvm.io)
+
+To set the default Ruby version using rvm
+
+```
+rvm --default use [MAJOR.MINOR.PATCH]
+```
+
+
 ## Deploying with Capistrano
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
+
+### To upgrade a minor version of Ruby that is being used with RVM
+
+When deploying an app using **RVM** in conjunction with Capistrano and using a version of **asdf** to also manage Rubies.
+
+1. Make certain that both **RVM** and **asdf** are using the same version of Ruby to ease deployment.
+
+
+### To make Capistrano work with SSH and public key forwarding
 
 - When deploying using public key auth with ssh make and the following setting is true `forward_agent: true` be certain to make sure `ssh-agent` is running locally and your current pub key has been added to the agent.
 - Some useful commands to remember.
