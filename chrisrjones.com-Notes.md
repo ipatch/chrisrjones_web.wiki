@@ -60,6 +60,20 @@ To update the gemset for a particular version of Ruby
 rvm --create --ruby-version ruby-2.4.4@CrjCom
 ```
 
+To troubleshoot a troubled **Gemfile** or a **Gemfile.lock** ie. with the below error messages
+
+```
+You are trying to install in deployment mode after changing
+your Gemfile. Run `bundle install` elsewhere and add the
+updated Gemfile.lock to version control.
+```
+
+```
+Unable to find a spec satisfying rails (~> 4.2.10) in the set. Perhaps the lockfile is corrupted?
+```
+
+🚨  Do not delete a `Gemfile.lock`, it will cause more trouble that it's worth. 
+
 ### To make Capistrano work with SSH and public key forwarding
 
 - When deploying using public key auth with ssh make and the following setting is true `forward_agent: true` be certain to make sure `ssh-agent` is running locally and your current pub key has been added to the agent.
