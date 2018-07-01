@@ -1,4 +1,30 @@
-# Table of Contetns
+## Table of Contetns
+- [General Notes](#general-notes)
+- [Deploying With Capistrano](#deploying-with-capistrano)
+- [Working in the rails console](#working-in-the-rails-console)
+- [Troubleshooting PostgreSQL](#troubleshooting-postgresql)
+- [PostgreSQL **Restoring a DB**](#postgresql-restoring-a-db)
+- [Working with Migrations](#working-with-migrations)
+- [Working with `rake`](#working-with-rake)
+- [Randoms](#randoms)
+- [Useful Links](#useful-links)
+- [TODOs](#todos)
+
+<a href="general-notes"></a>
+
+## General Notes
+
+To migrate a rails app to use a **Node.js** runtime
+
+1. Edit the `boot.rb` file accordingly
+2. Edit the deployment files / scripts accordingly
+3. Make sure the **Node.js** bin, ie. `node` is the `$USER` `$PATH`.
+
+To verify **Node.js** has been setup properly, run the below command from the project root
+
+```
+rake about
+```
 
 ## Deploying with Capistrano
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
@@ -9,6 +35,10 @@
 ssh-agent
 ssh-add ~/.ssh/id_rsa
 ```
+
+### Useful Links
+- [Gist - Deploying with Capistrano](https://gist.github.com/eaconde/ecbc63d4ab4699fdd7fd)
+
 
 ## Working in the rails console
 To find an article using the rails console
@@ -70,10 +100,7 @@ To roll back one migration
 ```fish
 bundle exec rake db:rollback STEP=1
 ```
-
-## Deploying with Capistrano
-### Useful Links
-* [Gist - Deploying with Capistrano](https://gist.github.com/eaconde/ecbc63d4ab4699fdd7fd)
+<a href="working-with-rake"></a>
 
 ## Working with `rake`
 To display a list of all `rake` tasks for a given project
@@ -89,6 +116,8 @@ To print a list enviroment settings such as the JS runtime be used
 rake about
 ```
 
+<a href="randoms"></a>
+
 ## Randoms
 To allow / parse HTML tags in the body of a blog post
 > use the `sanitize` method
@@ -102,7 +131,7 @@ kill -9 PID
 ```
 
 ## Useful links
-* [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
+- [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
 ## TODO
-- [ ] create a TOC for this document
+- ~~~[x] create a TOC for this document~~~
