@@ -50,11 +50,16 @@ To status the environmet on a remote system using `rake about`
 2. Login with the appropiate user that is managing the deployed app, and intialize rvm if it hasn't been done already.
 
 ```
-rvm use [MAJOR.MINOR.PATH]
+rvm use [MAJOR.MINOR.PATCH]
 cd /path/to/app/
 bundle exec rake about
 ```
 
+To update the gemset for a particular version of Ruby
+
+```
+rvm --create --ruby-version ruby-2.4.4@CrjCom
+```
 
 ### To make Capistrano work with SSH and public key forwarding
 
