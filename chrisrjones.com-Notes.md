@@ -83,6 +83,19 @@ ssh-agent
 ssh-add ~/.ssh/id_rsa
 ```
 
+### Troubleshooting a `cap` deployment
+
+🚨  For simplisty and peace of mind,
+1. make sure both `asdf` and `rvm` are **both** using the same version of ruby
+2. make sure [bundler](http://bundler.io) has been install for both rubies, ie. for asdf and rvm 
+```
+gem install bundler
+```
+3. Make rvm is the same version on both development, ie. local and on prod.
+```
+rvm get head
+```
+
 ### Useful Links
 - [Gist - Deploying with Capistrano](https://gist.github.com/eaconde/ecbc63d4ab4699fdd7fd)
 
