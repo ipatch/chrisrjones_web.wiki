@@ -3,9 +3,12 @@
 ## Ruby Notes
 
 ### Preamble - Text Editor
+
 > ⚠️ Try and remember to set your text editor to use 2 spaces instead of tabs, others will appreciate ❤️
 
 > Something I regret is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻
+
+### Syntax Checking Ruby and erb files
 
 To syntax a ruby file for syntax errors, ie. kind of known as linting a ruby file
 
@@ -13,9 +16,23 @@ To syntax a ruby file for syntax errors, ie. kind of known as linting a ruby fil
 ruby -c mr-fancy-42-file.rb
 ```
 
+To syntax an embedded Ruby file, ie. an **erb** file commonly used with the rails templating engine
+
+1. Install **rails-erb-check**
+
+```
+gem install rails-erb-check
+```
+
+To syntax a `mr-fancy-42-template-file.html.erb`
+
+```
+rails-erb-check mr-fancy-42-template-file.html.erb
+```
+
 ## Working with [RubyGems](https://rubygems.org)
 
-**gem** is is the app for interacting with bundled ruby apps on a system.
+**gem** is the app for interacting with bundled ruby apps on a system.
 
 To list locally installed gems on the system
 
@@ -46,6 +63,21 @@ To check a `Gemfile` for syntax errors
 ```
 ruby -c Gemfile
 ```
+
+To read documenation for a particular gem, ie. **rails** or **sinatra**
+
+```
+ri rails
+```
+
+
+
+To view documentation for installed RubyGems installed for paritcular version of Ruby installed on the sytem in a web browser
+
+```
+gem server
+```
+
 
 ## Rails Notes
 > rails defaults to the system encoding which is _UTF-8_ the majority of the time.
