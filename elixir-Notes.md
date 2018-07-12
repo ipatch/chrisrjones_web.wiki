@@ -1,4 +1,38 @@
-## elixir_bookmarks
+## Working with Erlang and Elixir
+
+## Working with Erlang
+
+### Working with rebar3
+
+The unofficial package manager for Erlang is widely considered [**rebar3**](http://www.rebar3.org/)
+
+To install **rebar3** on macOS from git source
+
+```
+git clone git@github.com:erlang/rebar3.git
+cd rebar3
+./bootstrap
+./rebar3 local install
+```
+
+> If erlang was installed using **asdf** version manager, then symlink `$HOME/.cache/rebar3/bin/rebar3` to `$HOME/.asdf/shims/rebar3`
+
+```
+ln -sf $HOME/.cache/rebar3/bin/rebar3 $HOME/.asdf/shims/rebar3
+```
+
+For more information on working with **rebar3**, see [rebar3.org](http://rebar3.org)
+
+To create a new _app_ using rebar3
+
+```
+rebar3 new app [mr-fancy-rebar3-app]
+```
+
+To add dependencies to a **rebar3** _app_ edit `rebar.config` and dependencies such as **cowboy** within **deps**.
+
+### Erlang TODOs
+- [ ] figure out how to make a comment within an erlang source code file.
 
 ## Definitions
 - **erts** Erlang Run-Time System
