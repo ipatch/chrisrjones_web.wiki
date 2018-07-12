@@ -7,6 +7,12 @@
 
 > Something I regret is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻
 
+To syntax a ruby file for syntax errors, ie. kind of known as linting a ruby file
+
+```
+ruby -c mr-fancy-42-file.rb
+```
+
 ## Working with [RubyGems](https://rubygems.org)
 
 **gem** is is the app for interacting with bundled ruby apps on a system.
