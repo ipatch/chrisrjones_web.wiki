@@ -70,14 +70,11 @@ To read documenation for a particular gem, ie. **rails** or **sinatra**
 ri rails
 ```
 
-
-
 To view documentation for installed RubyGems installed for paritcular version of Ruby installed on the sytem in a web browser
 
 ```
 gem server
 ```
-
 
 ## Rails Notes
 > rails defaults to the system encoding which is _UTF-8_ the majority of the time.
