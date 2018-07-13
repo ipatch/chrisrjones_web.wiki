@@ -40,11 +40,53 @@ To add dependencies to a **rebar3** _app_ edit `rebar.config` and dependencies s
 ## Courses
 - [**Pragmatic** Developing with Elixir/OTP](https://online.pragmaticstudio.com/courses/elixir/)
 
-## Notes
+<a href="working-with-elixir"></a>
+
+## Working with Elixir
 - In Elixir **ALL** data is immutable.
 - `.ex` files need to be compiled into bytecode before they can run.
 - Module names in Elixir are camel case, ie. `MyModule`
 - Function names in Elixir are snake case, ie. `my_function`
+
+## Working with `mix`
+
+To create a new Elixir project using **mix**
+
+```
+mix new [project-name] --module [PROJECTNAME]
+```
+
+**Ex**
+
+```
+mix new cow_servy --module CowServy
+```
+
+### Building a Simple web server in Elixir
+
+To build a simple _Hello, World!_ web server in elixir
+
+1. Create an elixir project using mix
+2. Add **cowboy** and **plug** as dependencies to `mix.exs`
+3. Install the included dependencies
+```
+mix deps.get
+```
+4. Edit `/lib/cow_servy.ex` and add [these](https://github.com/elixir-plug/plug#hello-world) contents to the file.
+5. Build the project
+```
+iex -S mix
+```
+6. Compile `/lib/cow_servy.ex` if needed, otherwise start the web server process
+```elixir
+iex> c "lib/cow_servy.ex"
+iex> {:ok, _} = Plug.Adapters.Cowboy2.http CowServy, []
+```
+
+7. Access local server at **http://localhost:4000**
+
+
+
 
 ## iex Sessions
 - the <kbd>r</kbd> key can be used in an interactive elixir session _iex_ when a change is made to a `.ex` file to update and recompile the app.
