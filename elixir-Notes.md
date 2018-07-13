@@ -77,16 +77,31 @@ mix deps.get
 ```
 iex -S mix
 ```
-6. Compile `/lib/cow_servy.ex` if needed, otherwise start the web server process
+6. 
+  1. Compile `/lib/cow_servy.ex` if needed, otherwise start the web server process
 ```elixir
 iex> c "lib/cow_servy.ex"
 iex> {:ok, _} = Plug.Adapters.Cowboy2.http CowServy, []
 ```
+  2. An alternative way to run compile and run the web server
+```elixir
+iex> Plug.Adapters.Cowboy2.http(CowServy, %{})
+```
 
 7. Access local server at **http://localhost:4000**
 
+#### Elixir CowServy
 
+The **iex** session does not need to be reloaded when expiermenting, ie. making changes to a `.ex` file, as Elixir, iex, and mix support compiling within the same **iex** session.
 
+**Ex**
+If a change is made to `lib/cow_servy.ex` the module can be reloaded with the below **iex** command
+
+```
+iex> r(CowServy)
+```
+
+> The simple **CowServy** module will need to be started before changes can be reflected a browser session.
 
 ## iex Sessions
 - the <kbd>r</kbd> key can be used in an interactive elixir session _iex_ when a change is made to a `.ex` file to update and recompile the app.
