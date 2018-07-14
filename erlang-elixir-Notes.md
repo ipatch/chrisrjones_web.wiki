@@ -1,6 +1,40 @@
-## Working with Erlang and Elixir
+<a href="contents"></a>
+
+## Contents
+- [Working with Erlang](#working-with-erlang)
+  - [Working with rebar3](#working-with-rebar3)
+  - [Erlang TODOs](#erlang-todos)
+- [Definitions](#definitions)
+- [Courses](#courses)
+- [Working with Elixir](#working-with-elixir)
+- [Understanding documentation in Elixir](#understanding-documentation-in-elixir)
+- [Working with `mix`](#working-with-mix)
+  - [Building a Simple web server in Elixir](#building-a-simple-web-server-in-elixir)
+    - [Elixir CowServy](#elixir-cowservy)
+- [iex Sessions](#iex-sessions)
+- [Useful Links](#useful-links)
+  - [Screencasts](#screencasts)
+  - [News](#news)
+  - [Deployment](#deployment)
+- [Working with Phoenix framework](#working-with-phoenix-framework)
+  - [Random Notes](#random-notes)
+- [Useful Links](#other-useful-links)
+  - [Testing Frameworks](#testing-frameworks)
+  - [API](#api)
+  - [GraphQL](#graphql)
+  - [Job Board](#job-boards)
+
+<a href="working-with-erlang"></a>
 
 ## Working with Erlang
+
+To make a comment, ie. a _programmers comment_ in a erlang source code file
+
+```
+% The percent character denotes a programmers in Erlang
+```
+
+<a href="working-with-rebar3"></a>
 
 ### Working with rebar3
 
@@ -31,11 +65,17 @@ rebar3 new app [mr-fancy-rebar3-app]
 
 To add dependencies to a **rebar3** _app_ edit `rebar.config` and dependencies such as **cowboy** within **deps**.
 
+<a href="erlang-todos"></a>
+
 ### Erlang TODOs
-- [ ] figure out how to make a comment within an erlang source code file.
+- [%] ~~~figure out how to make a comment within an erlang source code file.~~~
+
+<a href="definitions"></a>
 
 ## Definitions
 - **erts** Erlang Run-Time System
+
+<a href="courses"></a>
 
 ## Courses
 - [**Pragmatic** Developing with Elixir/OTP](https://online.pragmaticstudio.com/courses/elixir/)
@@ -47,6 +87,19 @@ To add dependencies to a **rebar3** _app_ edit `rebar.config` and dependencies s
 - `.ex` files need to be compiled into bytecode before they can run.
 - Module names in Elixir are camel case, ie. `MyModule`
 - Function names in Elixir are snake case, ie. `my_function`
+
+<a href="understanding-documentation-in-elixir"></a>
+
+## Understanding documentation in Elixir
+
+It is to my understanding that when reading something like the below
+
+**call(conn, level)**
+  _Callback implementation for_ `Plug.call/2`
+
+...when calling **Plug.call/2** the call is going to require 2 arguments.
+
+<a href="working-with-mix"></a>
 
 ## Working with `mix`
 
@@ -61,6 +114,8 @@ mix new [project-name] --module [PROJECTNAME]
 ```
 mix new cow_servy --module CowServy
 ```
+
+<a href="building-a-simple-web-server-in-elixir"></a>
 
 ### Building a Simple web server in Elixir
 
@@ -90,6 +145,8 @@ iex> Plug.Adapters.Cowboy2.http(CowServy, %{})
 
 7. Access local server at **http://localhost:4000**
 
+<a href="elixir-cowservy"></a>
+
 #### Elixir CowServy
 
 The **iex** session does not need to be reloaded when expiermenting, ie. making changes to a `.ex` file, as Elixir, iex, and mix support compiling within the same **iex** session.
@@ -103,8 +160,42 @@ iex> r(CowServy)
 
 > The simple **CowServy** module will need to be started before changes can be reflected a browser session.
 
+To start **CowServy**
+
+```
+iex> Plug.Adapters.Cowboy2.http(CowServy, %{})
+```
+
+To identify the PID process launched with with the above command
+
+```
+iex> self()
+```
+
+**TODO** 
+- [ ] figure out how to kill an elixir process started from iex while in iex.
+- [ ] figure out how to display the response time within the iex session.
+
+<a href="iex-sessions"></a>
+
 ## iex Sessions
 - the <kbd>r</kbd> key can be used in an interactive elixir session _iex_ when a change is made to a `.ex` file to update and recompile the app.
+
+To start a mix app and keep running, ie. it won't exit
+
+```
+mix run --no-halt
+```
+
+An elixir script file, ie. `.exs` can be run with the below command
+
+```
+mix run /path/to/mr-fany-elixir-script.exs
+```
+
+For more information on scaffolding a mix application [see](https://stackoverflow.com/a/30688873)
+
+<a href="useful-links"></a>
 
 ## Useful Links
 - [GitHub - Great 👌 Reference for Elixir](https://github.com/itsgreggreg/elixir_quick_reference)
@@ -115,17 +206,27 @@ iex> r(CowServy)
 - [GitHub - elixir style guide](https://github.com/christopheradams/elixir_style_guide)
 - [medium.com - GraphQL with Elixir/Phoenix and Absinthe](https://itnext.io/graphql-with-elixir-phoenix-and-absinthe-6b0ffd260094)
 
+<a href="screencasts"></a>
+
 ### Screencasts
 - [DailyDrip](https://www.dailydrip.com/)
 
+<a href="news"></a>
+
 ### News
 - [elixirstatus.com](http://elixirstatus.com/)
+
+<a href="development"></a>
 
 ### Deployment
 - [Deploying Phoenix on Ubuntu with Gatling](https://dennisreimann.de/articles/phoenix-deployment-gatling-ubuntu-digital-ocean.html)
 - [Configuring NGINX for Phoenix applications](https://dennisreimann.de/articles/phoenix-nginx-config.html)
 
+<a href="working-with-phoenix-framework"></a>
+
 ## Working with Phoenix framework
+
+<a href="random-notes"></a>
 
 ### Random Notes
 A **context** can be singular or plural; i.e. ex: blog ex: sales
@@ -153,6 +254,8 @@ mix phx.gen.json Blog Article articles title:string
 - Article - schema
 - articles - table_name
 
+<a href="other-useful-links"></a>
+
 ## Useful Links
 - [GitHub - phoenix](https://github.com/phoenixframework/phoenix)
 - [GitHub - mroth benchmarking various web frameworks](https://github.com/mroth/phoenix-showdown)
@@ -162,17 +265,25 @@ mix phx.gen.json Blog Article articles title:string
 - [dockyard - email verification](https://dockyard.com/blog/2017/09/06/adding-email-verification-flow-with-phoenix)
 - [Official Phoenix Documentation](https://hexdocs.pm/phoenix/overview.html)
 
+<a href="testing-frameworks"></a>
+
 ### Testing Frameworks
 - [GitHub - espec - behavior testing](https://github.com/antonmi/espec)
 - [Test driven APIs](https://semaphoreci.com/community/tutorials/test-driven-apis-with-phoenix-and-elixir)
+
+<a href="api"></a>
 
 ### API
 - [dockyard - Building An Image Upload API With Phoenix](https://dockyard.com/blog/2017/08/22/building-an-image-upload-api-with-phoenix)
 - [Build a full-fledged API in five minutes](https://dreamconception.com/tech/phoenix-full-fledged-api-in-five-minutes/)
 
+<a href="graphql"></a>
+
 ### GraphQL
 - [YouTube - Bruce Williams & Benjamin Wilson | GraphQL in Practice](https://www.youtube.com/watch?v=d2qNlXtpWXM)
 - [howtographql.com - elixir](https://www.howtographql.com/graphql-elixir/0-introduction/)
+
+<a href="job-boards"></a>
 
 ### Job Boards
 - [plataformatec - Job Board](http://plataformatec.com.br/elixir-radar/jobs)
