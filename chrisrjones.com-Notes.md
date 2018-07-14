@@ -200,4 +200,4 @@ kill -9 PID
 - [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
 ## TODO
-- ~~~[x] create a TOC for this document~~~
+- [x] ~~~create a TOC for this document~~~
