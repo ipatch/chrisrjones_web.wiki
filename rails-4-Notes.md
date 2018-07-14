@@ -1,12 +1,12 @@
 ## General Notes
-* rails follows convention over configuration software design paradigm.
-* rails v4.0 requires ruby >= 1.9.2
+- rails follows the _convention over configuration_ software design paradigm.
+- rails v4.0 requires ruby >= 1.9.2
 
 ---
 
 <details>
 <summary>A pictorial 📸 diagram explaining rails</summary>
-<img src="https://raw.githubusercontent.com/wiki/ipatch/ruby_bookmarks/lib/ruby-on-rails-design-pattern.svg?sanitize=true">
+<img src="https://raw.githubusercontent.com/wiki/ipatch/crj.com/lib/ruby-on-rails-design-pattern.svg?sanitize=true">
 </details>
 
 ## Useful commands
