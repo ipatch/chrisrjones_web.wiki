@@ -1,9 +1,12 @@
-## Table of Contetns
+<a href="contents"></a>
+
+## Contetns
 - [General Notes](#general-notes)
+- [File Uploads](#file-uploads)
 - [Deploying With Capistrano](#deploying-with-capistrano)
 - [Working in the rails console](#working-in-the-rails-console)
 - [Troubleshooting PostgreSQL](#troubleshooting-postgresql)
-- [PostgreSQL **Restoring a DB**](#postgresql-restoring-a-db)
+  - [PostgreSQL **Restoring a DB**](#postgresql-restoring-a-db)
 - [Working with Migrations](#working-with-migrations)
 - [Working with `rake`](#working-with-rake)
 - [Randoms](#randoms)
@@ -26,6 +29,12 @@ To verify **Node.js** has been setup properly, run the below command from the pr
 rake about
 ```
 
+<a href="file-uploads"></a>
+
+## File Uploads
+- [Uploading files directly to a database using rails 4](http://ryan.endacott.me/2014/06/10/rails-file-upload.html)
+- [**GitHub** Rails-File-Upload-Example](https://github.com/ryan-endacott/Rails-File-Upload-Example)
+
 ## Working with [`rvm`](https://rvm.io)
 
 To set the default Ruby version using rvm
@@ -35,6 +44,7 @@ rvm --default use [MAJOR.MINOR.PATCH]
 ```
 
 ## Deploying with Capistrano
+
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
 
 ### To upgrade a minor version of Ruby that is being used with RVM
@@ -78,6 +88,7 @@ Unable to find a spec satisfying rails (~> 4.2.10) in the set. Perhaps the lockf
 
 - When deploying using public key auth with ssh make and the following setting is true `forward_agent: true` be certain to make sure `ssh-agent` is running locally and your current pub key has been added to the agent.
 - Some useful commands to remember.
+
 ```fish
 ssh-agent
 ssh-add ~/.ssh/id_rsa
@@ -101,27 +112,33 @@ rvm get head
 
 
 ## Working in the rails console
+
 To find an article using the rails console
+
 ```ruby
 Article.find_by_slug(‘please-delete’)
 ```
 
 To start the rails console in a production environment
-```fish
+
+```
 rails console production
 ```
 
 To find out what ENV vars are set
-```fish
+
+```
 puts ENV.keys
 ```
 
 To print the details of a User model
-```rails
+
+```
 User.find(1)
 ```
 
 To change the value of a user via the rails console
+
 ```ruby
 User.find(1)
 u = User.find(1)
@@ -132,11 +149,13 @@ u.save
 ## Troubleshooting PostgreSQL
 
 To test if local database connections can be made
+
 ```fish
 psql -d postgres -U [mr_fancy_pants_user] -h localhost
 ```
 
 To print the type of connection being made once inside the `psql` monitor
+
 ```sql
 \conninfo
 ```
@@ -152,31 +171,38 @@ psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
 ```
 
 ## Working with migrations
-To print the status of migrations, ie _UP_ or _DOWN_
+
+To print the status of migrations, ie **UP** or **DOWN**
+
 ```fish
 bundle exec rake db:migrate:status
 ```
+
 To roll back one migration
+
 ```fish
 bundle exec rake db:rollback STEP=1
 ```
+
 <a href="working-with-rake"></a>
 
 ## Working with `rake`
+
 To display a list of all `rake` tasks for a given project
 
-```fish
+```
 bundle exec rake -T
 ```
+
 To clear the log files
 
-```fish
+```
 bundle exec rake log:clear
 ```
 
 To print a list enviroment settings such as the JS runtime be used
 
-```fish
+```
 rake about
 ```
 
