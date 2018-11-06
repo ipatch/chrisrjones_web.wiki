@@ -2,133 +2,146 @@
 
 👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈
 
+<a id="ruby-notes"></a>
+
 ## Ruby Notes
+
+<a id="preamble"></a>
 
 ### Preamble - Text Editor
 
-> ⚠️ Try and remember to set your text editor to use 2 spaces instead of tabs, others will appreciate ❤️
+> Something I regret is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
 
-> Something I regret is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻
+<a id="linting-ruby-file"></a>
 
 ### Syntax Checking Ruby and erb files
 
-To syntax a ruby file for syntax errors, ie. kind of known as linting a ruby file
+To lint a ruby file for syntax errors, ie. kind of known as linting a ruby file
 
-```
-ruby -c mr-fancy-42-file.rb
+```shell
+ruby -c /path/to/mr-fancy-42-file.rb
 ```
 
 To syntax an embedded Ruby file, ie. an **erb** file commonly used with the rails templating engine
 
 1. Install **rails-erb-check**
 
-```
+```shell
 gem install rails-erb-check
 ```
 
 To syntax a `mr-fancy-42-template-file.html.erb`
 
-```
+```shell
 rails-erb-check mr-fancy-42-template-file.html.erb
 ```
 
+<a id="working-with-rubygems"></a>
+
 ## Working with [RubyGems](https://rubygems.org)
 
-**gem** is the app for interacting with bundled ruby apps on a system.
+**gem** is an app for interfacing with ruby gems, ie. packaged ruby apps from [RubyGems](http://rubygems.org)
 
 To list locally installed gems on the system
 
-```fish
+```shell
 gem list
 ```
 
 Yet another way to show a list of locally installed gems
 
-```fish
+```shell
 gem query --local
 ```
 
 To install a gem
 
-```fish
+```shell
 gem install rails
 ```
 
 To update gems
 
-```fish
+```shell
 gem update --system
 ```
 
-To check a `Gemfile` for syntax errors
+To check a `Gemfile` for syntax errors as stated above
 
-```
+```shell
 ruby -c Gemfile
 ```
 
 To read documenation for a particular gem, ie. **rails** or **sinatra**
 
-```
+```shell
 ri rails
 ```
 
 To view documentation for installed RubyGems installed for paritcular version of Ruby installed on the sytem in a web browser
 
-```
+```shell
 gem server
 ```
 
+<a id="rails-notes"></a>
+
 ## Rails Notes
-> rails defaults to the system encoding which is _UTF-8_ the majority of the time.
 
-> Make sure all databases have been created before trying to deploy a rails app.
+- rails defaults to the system encoding which is _UTF-8_ the majority of the time.
+- Generally it's a good idea to check and make sure databases have been created before trying to deploy a rails app.
 
-```fish
+```shell
 rake db:create:all
 ```
 
 To create a project without a test suite
 
-```
+```shell
 rails new _project_name_ -T
 ```
 
 To delete a model
 
-```
+```shell
 rails destroy model _model_name_
 ```
 
 To run all the migrations for the DB
 
-```fish
+```shell
 rake db:migrate
 ```
 
 To show the status of the migrations, ie. whether they have been applied or not
-```fish
+
+```shell
 rake db:migrate:status
 ```
 
 To rollback one migration
 
-```fish
+```shell
 rake db:rollback
 ```
 
 To clear the contents of the DB
 
-```fish
+```shell
 rake db:reset
 ```
 
+<a id="working-with-postgresql"></a>
+
 ## Working with PostgreSQL
+
+<a id="postgresql-installation"></a>
 
 ### Installation
 
 To install postgres suite of tools on Debian
 
-```fish
+```shell
 apt-get install postgresql-client postgresql postgresql-contrib
 sudo -u postgres psql
 ALTER USER postgres PASSWORD 'mrFancyPantsPassword';
@@ -136,16 +149,20 @@ ALTER USER postgres PASSWORD 'mrFancyPantsPassword';
 
 Then proceed to create a user role who can create, edit, and drop databases in psql.
 
-```fish
+```sql
 CREATE USER [mrFancyPantsUser] WITH PASSWORD 'mrFancyPantsPassword';
-ALTER USER [mr_fancy_pants_user] CREATEDB; 
+ALTER USER [mr_fancy_pants_user] CREATEDB;
 ```
+
+<a id="postgres-definitions"></a>
 
 ### Definitions
 
-* foreign key - a table column whose values reference rows in another table
-* index - a data structure on a table to increase lookup speed
-* schema - the structure definition of a database, i.e. tables columns and indexes of DB
+- foreign key - a table column whose values reference rows in another table
+- index - a data structure on a table to increase lookup speed
+- schema - the structure definition of a database, i.e. tables columns and indexes of DB
+
+<a id="working-with-psql"></a>
 
 ### psql
 
@@ -181,7 +198,7 @@ ALTER USER [mr_fancy_pants_user] SUPERUSER;
 
 To create a Postgres database
 
-```fish
+```shell
 createdb <database_name>
 ```
 
@@ -193,14 +210,14 @@ create database mr_fancy_pants;
 
 To create a new DB user for postgres
 
-```fish
+```shell
 sudo -u postgres createuser <user_name>
 createuser --interactive
 ```
 
 To set a database password for a user in Postgres database
 
-```
+```shell
 su - postgres
 psql
 alter user <user_name> with password ‘my_secret_password’;
@@ -214,7 +231,7 @@ alter user <user_name> with password ‘my_secret_password’;
 
 To create a database w/ a user having all privileges on the DB.
 
-```fish
+```shell
 su - postgres
 psql
 grant all privileges on database <database_name> to <userName>;
@@ -223,7 +240,7 @@ grant all privileges on database <database_name> to <userName>;
 
 To dump a postgres database to a `.sql` file
 
-```fish
+```shell
 pg_dump <dbname> > <fileName.sql>
 ```
 
@@ -233,13 +250,17 @@ To import a `.sql` file into a postgres database, [see 🙈](https://stackoverfl
 
 To create a postgres DB user
 
-```fish
+```shell
 sudo -u postgres createuser <userName>
 ```
+
+<a id="postgres-tshooting"></a>
 
 ### Postgres troubleshooting
 
 _psql: FATAL:  Peer authentication failed for user_  [see 🙈](https://stackoverflow.com/a/21889759/708807)
+
+<a id="mysql-notes"></a>
 
 ## MySQL Notes
 
@@ -281,11 +302,14 @@ mysql> show fields from users;
 
 MySQL socket location on a Debian system
 
-```fish
+```conf
 /var/run/mysqld/mysqld.sock
 ```
 
+<a id="mysql-useful-links"></a>
+
 ## Useful Links
+
 - [meetup - RubyFTW](https://www.meetup.com/RubyFTW-Fort-Worth-Ruby-User-Group/)
 - [YouTube - rails to phoenix](https://www.youtube.com/watch?v=OxhTQdcieQE)
 - [reddit - rails](https://www.reddit.com/r/rails/)
@@ -294,11 +318,16 @@ MySQL socket location on a Debian system
 - [treehouse - creating SEO friendly URLs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 - [running CLI commands from within Ruby](https://blog.bigbinary.com/2012/10/18/backtick-system-exec-in-ruby.html)
 - [rubular - Ruby Regular Expression Editor](http://www.rubular.com/)
+
 ### Documentation
+
 - [Official Ruby Documentation](http://ruby-doc.org/)
+
 ### marketplace platforms
+
 - [baserails.com - marketplace tutorial](https://www.baserails.com/marketplace)
+
 ### Deploy
+
 - [DigitalOcean - deploying a rails app](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
 - [StackOverflow - capistrano - prevent echoing of passwords](https://stackoverflow.com/questions/33665180/how-to-prevent-capistrano-from-displaying-password-when-deploying)
-
