@@ -84,6 +84,11 @@ To view documentation for installed RubyGems installed for paritcular version of
 gem server
 ```
 
+To print a list of all available versions of a ruby gem ie. downloadable version from rubygems.org
+
+```shell
+gem list [GEM_NAME] -ra
+
 <a id="rails-notes"></a>
 
 ## Rails Notes
