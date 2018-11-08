@@ -3,6 +3,7 @@
 ## Contents
 
 - [General Notes](#general-notes)
+- [Benchmarking](#benchmarking)
 - [Useful Commands](#useful-commands)
 - [Working with Databases](#working-with-databases)
 - [Naming Conventions](#naming-conventions)
@@ -26,6 +27,13 @@
 <summary>A pictorial 📸 diagram explaining rails</summary>
 <img src="https://raw.githubusercontent.com/wiki/ipatch/crj.com/lib/ruby-on-rails-design-pattern.svg?sanitize=true">
 </details>
+
+<a id="benchmarking"></a>
+
+## Benchmarking
+
+
+
 
 <a id="useful-commands"></a>
 
