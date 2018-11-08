@@ -12,7 +12,7 @@
    viewBox="0 0 623.38452 201.21243"
    stroke-miterlimit="10"
    id="svg111"
-   sodipodi:docname="ruby-on-rails-design-pattern-elements-crop.svg"
+   sodipodi:docname="ruby-on-rails-design-pattern.svg"
    inkscape:version="0.92.2 5c3e80d, 2017-08-06"
    width="623.38452"
    height="201.21243"
@@ -25,7 +25,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -60,13 +60,13 @@
      inkscape:window-height="795"
      id="namedview113"
      showgrid="true"
-     inkscape:zoom="0.94260555"
-     inkscape:cx="311.69228"
+     inkscape:zoom="2.6660911"
+     inkscape:cx="293.12672"
      inkscape:cy="100.60622"
      inkscape:window-x="110"
      inkscape:window-y="42"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer5"
+     inkscape:current-layer="layer3"
      showguides="false"
      inkscape:guide-bbox="true"
      fit-margin-top="0"
@@ -218,8 +218,8 @@
        width="32"
        transform="rotate(92.436627)" />
     <image
-       y="-192.96284"
-       x="-404.82016"
+       y="-192.32919"
+       x="-395.80927"
        id="image7272"
        xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAfCAYAAACGVs+MAAAABHNCSVQICAgIfAhkiAAAAp5JREFU SInF1s8rtF0cx/HPNR7XVaSMxTVxKSYj2RBKWanJAkmNnZjN3R3N0oKlslCStZqSLIi6Vprlkz/A RkpZSBYayq8JM42p+fG+V6PbTXeenvnxqbM43zp9X53OOR11dnYyPz/P7e0tVciUlpaWMAyDxsZG RkZGODk5qSzg5eUF27aRhCRs26anp4e9vT1yuVz5AQCRSASPx/OOkERDQwN+v5/V1VVSqVR5AY+P j7S2tn4AFEdtbS2O4zA7O8v19XV5AADhcBjDML5ESMI0TUzT5Pj4uDyAm5sbHMf5cgc6OjqIRqMk k8lSNv8IAJiamvrQ3DAMAoEA6XS61I3fW3r0WzY2NtTc3Pw+HxgYkGVZWllZUdnyJ2lsbAxJOI5D PB7n7u6O3t5eFhcXy7IDnwDn5+d4vV4mJibea4lEgsHBQSKRCIVCobwAgOHhYQ4ODj7Unp+fGRoa Ym5ujnw+X17A09MTmUzmUz2VShEMBpmZmSGbzZYE4PnqXDQ1NcmyrE/1+vp6xWIx3d/fKxwOK5fL /e8z+CXgb6mrq1MsFlM6ndb09LSy2WxlAZJkWZZc11U+n1coFFImk6ksQJJM05TruvJ6vQqFQnp7 e6ssQJJqamq0s7Mjn8+n0dFRJZPJygKKiO3tbQUCAY2Pj+v19bWyAEnyeDza2tpSf3+/gsGgEonE 9xeX4jIXUygUWFhYoK+vj4eHh2+9AyUFFLO8vEx3d/d3PrrlAQCsra3R1dVFPB6vDgBgfX0dv9/P 1dVVdQAAm5ubtLe3c3l5WR0AQDQapa2tjYuLi+oAAHZ3d3Ech7Ozs+oAAPb392lpaeH09LQ6AADX dbFtu/i9rzwA4PDwEJ/Px9HR0c9/JP0oxXP8XzI5OSnAFwwG//0FpWhG4tIo734AAAAASUVORK5C YII= "
        style="image-rendering:optimizeSpeed"
@@ -247,6 +247,49 @@
        height="31"
        width="32"
        transform="rotate(-42.325628)" />
+    <image
+       y="-266.95197"
+       x="-101.68881"
+       id="image869"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAfCAIAAAAJNFjbAAAAA3NCSVQICAjb4U/gAAACMklEQVRI
+ibXWz4tpYRgH8PcoRynF5oijjNCkqZFIKVHTWCgbVsQ0NQuTzZQFdnZK/gBlT9RZaf6K2WhKWUgW
+YmryI78pju9d6Oreubebuc757t6393k+Pe+7eYnZbH5+fv74+IA4Iel0mqIopVJ5f3/faDSEB2az
+GcMwhBBCCMMwt7e3lUplv98LBgBIJBISiYT8jEKhMBgMuVxuuVwKA4xGI51OR36PVCplWTYWi/V6
+vUsBAA8PDxRFkT9C0zRN029vb5cCg8GAZdkvExiNxlKptFgsBJgAQCgUOnWnKMpkMq3X60tafwW6
+3a5GozkCDofj5uYmk8kICQDw+/2EEJZl+/3+5+en1WpNpVJCAq1WS6VSBQKB43IymTidzkQicTgc
+hAEAeL3eWq12Wk6nU5fLFY/HeZ4XBhiPx9vt9ted5XJ5d3cXjUZ3u50AwF+zWq18Pl84HP4PQ0LO
+iFwuf319Xa/XkUhkt9udU3LKWQAhRCaTcRzH83wwGNxut8IDhBCapjmOU6lUwWBws9mcW/bdO93v
+94+Pjx6PZz6fn3P+2wAAnuefnp7cbvdsNhMFAHA4HF5eXux2+3g8FgU4Gslk0mazDYdDUYBjstms
+xWL5x5/hUgBAPp+/vr7u9/tiAQAKhYLBYOh2u2IBAIrF4tXVVafTEQsAUCqV9Hp9u90WCwBQLpdZ
+lm02m2IBAKrVqlarfX9/FwsAwHEcwzDHz44oAIB6va5WqweDgVgAgONr/wD0FpAlNkM7HAAAAABJ
+RU5ErkJggg==
+"
+       style="image-rendering:optimizeSpeed"
+       preserveAspectRatio="none"
+       height="31"
+       width="32"
+       transform="rotate(136.49824)" />
+    <image
+       y="165.5627"
+       x="398.82413"
+       id="image880"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAfCAIAAAAJNFjbAAAAA3NCSVQICAjb4U/gAAACMklEQVRI
+ibXWz4tpYRgH8PcoRynF5oijjNCkqZFIKVHTWCgbVsQ0NQuTzZQFdnZK/gBlT9RZaf6K2WhKWUgW
+YmryI78pju9d6Oreubebuc757t6393k+Pe+7eYnZbH5+fv74+IA4Iel0mqIopVJ5f3/faDSEB2az
+GcMwhBBCCMMwt7e3lUplv98LBgBIJBISiYT8jEKhMBgMuVxuuVwKA4xGI51OR36PVCplWTYWi/V6
+vUsBAA8PDxRFkT9C0zRN029vb5cCg8GAZdkvExiNxlKptFgsBJgAQCgUOnWnKMpkMq3X60tafwW6
+3a5GozkCDofj5uYmk8kICQDw+/2EEJZl+/3+5+en1WpNpVJCAq1WS6VSBQKB43IymTidzkQicTgc
+hAEAeL3eWq12Wk6nU5fLFY/HeZ4XBhiPx9vt9ted5XJ5d3cXjUZ3u50AwF+zWq18Pl84HP4PQ0LO
+iFwuf319Xa/XkUhkt9udU3LKWQAhRCaTcRzH83wwGNxut8IDhBCapjmOU6lUwWBws9mcW/bdO93v
+94+Pjx6PZz6fn3P+2wAAnuefnp7cbvdsNhMFAHA4HF5eXux2+3g8FgU4Gslk0mazDYdDUYBjstms
+xWL5x5/hUgBAPp+/vr7u9/tiAQAKhYLBYOh2u2IBAIrF4tXVVafTEQsAUCqV9Hp9u90WCwBQLpdZ
+lm02m2IBAKrVqlarfX9/FwsAwHEcwzDHz44oAIB6va5WqweDgVgAgONr/wD0FpAlNkM7HAAAAABJ
+RU5ErkJggg==
+"
+       style="image-rendering:optimizeSpeed"
+       preserveAspectRatio="none"
+       height="31"
+       width="32" />
   </g>
   <g
      inkscape:groupmode="layer"
