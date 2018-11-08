@@ -39,7 +39,7 @@
 
 <details>
 <summary>Benchmarking RVM Ruby 2.5.3, rails 4.2.10, Node.js</summary>
-<img src="https://raw.githubusercontent.com/wiki/ipatch/crj.com/lib/shockleykustoms-benchmarking-ruby-2.5.1.png?sanitize=true">
+<img src="https://raw.githubusercontent.com/wiki/ipatch/crj.com/lib/shockleykustoms-benchmarking-ruby-2.5.3.png?sanitize=true">
 </details>
 
 <a id="useful-commands"></a>
