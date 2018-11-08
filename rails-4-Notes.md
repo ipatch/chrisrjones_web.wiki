@@ -32,8 +32,10 @@
 
 ## Benchmarking
 
-
-
+<details>
+<summary>Benchmarking RVM Ruby 2.3.1, rails 4.2.x, execjs & rubyracer</summary>
+<img src="https://raw.githubusercontent.com/wiki/ipatch/crj.com/lib/shockleykustoms-benchmarking-ruby-2.3.1.png?sanitize=true">
+</details>
 
 <a id="useful-commands"></a>
 
