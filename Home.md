@@ -10,7 +10,7 @@
 
 ### Preamble - Text Editor
 
-> Something I regret is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
+> A big regret I have is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
 
 <a id="linting-ruby-file"></a>
 
@@ -88,6 +88,7 @@ To print a list of all available versions of a ruby gem ie. downloadable version
 
 ```shell
 gem list [GEM_NAME] -ra
+```
 
 <a id="rails-notes"></a>
 
@@ -100,16 +101,16 @@ gem list [GEM_NAME] -ra
 rake db:create:all
 ```
 
-To create a project without a test suite
+To create a rails project without a test suite
 
 ```shell
-rails new _project_name_ -T
+rails new [project_name] -T
 ```
 
 To delete a model
 
 ```shell
-rails destroy model _model_name_
+rails destroy model [model_name]
 ```
 
 To run all the migrations for the DB
@@ -163,9 +164,9 @@ ALTER USER [mr_fancy_pants_user] CREATEDB;
 
 ### Definitions
 
-- foreign key - a table column whose values reference rows in another table
-- index - a data structure on a table to increase lookup speed
-- schema - the structure definition of a database, i.e. tables columns and indexes of DB
+- **foreign key** a table column whose values reference rows in another table
+- **index** a data structure on a table to increase lookup speed
+- **schema** the structure definition of a database, i.e. tables columns and indexes of DB
 
 <a id="working-with-psql"></a>
 
@@ -315,14 +316,14 @@ MySQL socket location on a Debian system
 
 ## Useful Links
 
-- [meetup - RubyFTW](https://www.meetup.com/RubyFTW-Fort-Worth-Ruby-User-Group/)
-- [YouTube - rails to phoenix](https://www.youtube.com/watch?v=OxhTQdcieQE)
-- [reddit - rails](https://www.reddit.com/r/rails/)
-- [rubytapas - sreencasts 📹](https://www.rubytapas.com/)
-- [haml2erb - convert haml to erb](https://haml2erb.org)
-- [treehouse - creating SEO friendly URLs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
+- [**meetup** RubyFTW](https://www.meetup.com/RubyFTW-Fort-Worth-Ruby-User-Group/)
+- [**YouTube** rails to phoenix](https://www.youtube.com/watch?v=OxhTQdcieQE)
+- [**reddit** rails](https://www.reddit.com/r/rails/)
+- [**rubytapas** sreencasts 📹](https://www.rubytapas.com/)
+- [**haml2erb** convert haml to erb](https://haml2erb.org)
+- [**treehouse** creating SEO friendly URLs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 - [running CLI commands from within Ruby](https://blog.bigbinary.com/2012/10/18/backtick-system-exec-in-ruby.html)
-- [rubular - Ruby Regular Expression Editor](http://www.rubular.com/)
+- [**rubular** Ruby Regular Expression Editor](http://www.rubular.com/)
 
 ### Documentation
 
@@ -330,9 +331,9 @@ MySQL socket location on a Debian system
 
 ### marketplace platforms
 
-- [baserails.com - marketplace tutorial](https://www.baserails.com/marketplace)
+- [**baserails.com** marketplace tutorial](https://www.baserails.com/marketplace)
 
 ### Deploy
 
-- [DigitalOcean - deploying a rails app](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
-- [StackOverflow - capistrano - prevent echoing of passwords](https://stackoverflow.com/questions/33665180/how-to-prevent-capistrano-from-displaying-password-when-deploying)
+- [**DigitalOcean** deploying a rails app](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
+- [**StackOverflow** capistrano - prevent echoing of passwords](https://stackoverflow.com/questions/33665180/how-to-prevent-capistrano-from-displaying-password-when-deploying)

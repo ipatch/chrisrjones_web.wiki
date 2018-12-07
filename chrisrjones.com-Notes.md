@@ -1,6 +1,7 @@
-<a href="contents"></a>
+<a id="contents"></a>
 
 ## Contetns
+
 - [General Notes](#general-notes)
 - [File Uploads](#file-uploads)
 - [Deploying With Capistrano](#deploying-with-capistrano)
@@ -13,7 +14,7 @@
 - [Useful Links](#useful-links)
 - [TODOs](#todos)
 
-<a href="general-notes"></a>
+<a id="general-notes"></a>
 
 ## General Notes
 
@@ -25,24 +26,28 @@ To migrate a rails app to use a **Node.js** runtime
 
 To verify **Node.js** has been setup properly, run the below command from the project root
 
-```
+```shell
 rake about
 ```
 
-<a href="file-uploads"></a>
+<a id="file-uploads"></a>
 
 ## File Uploads
+
 - [Uploading files directly to a database using rails 4](http://ryan.endacott.me/2014/06/10/rails-file-upload.html)
 - [**GitHub** Rails-File-Upload-Example](https://github.com/ryan-endacott/Rails-File-Upload-Example)
+
+<a id="working-with-rvm"></a>
 
 ## Working with [`rvm`](https://rvm.io)
 
 To set the default Ruby version using rvm
 
-```
+```shell
 rvm --default use [MAJOR.MINOR.PATCH]
 ```
 
+<a id="deploy-with-capistrano"></a>
 ## Deploying with Capistrano
 
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
@@ -58,7 +63,7 @@ To status the environmet on a remote system using `rake about`
 1. Make certain `rvm` dirs are in the `PATH` and to preface commands with `bundle exec`
 2. Login with the appropiate user that is managing the deployed app, and intialize rvm if it hasn't been done already.
 
-```
+```shell
 rvm use [MAJOR.MINOR.PATCH]
 cd /path/to/app/
 bundle exec rake about
@@ -66,30 +71,30 @@ bundle exec rake about
 
 To update the gemset for a particular version of Ruby
 
-```
+```shell
 rvm --create --ruby-version ruby-2.4.4@CrjCom
 ```
 
 To troubleshoot a troubled **Gemfile** or a **Gemfile.lock** ie. with the below error messages
 
-```
+```conf
 You are trying to install in deployment mode after changing
 your Gemfile. Run `bundle install` elsewhere and add the
 updated Gemfile.lock to version control.
 ```
 
-```
+```conf
 Unable to find a spec satisfying rails (~> 4.2.10) in the set. Perhaps the lockfile is corrupted?
 ```
 
-🚨  Do not delete a `Gemfile.lock`, it will cause more trouble that it's worth. 
+🚨 Do not delete a `Gemfile.lock`, it will cause more trouble that it's worth.
 
 ### To make Capistrano work with SSH and public key forwarding
 
 - When deploying using public key auth with ssh make and the following setting is true `forward_agent: true` be certain to make sure `ssh-agent` is running locally and your current pub key has been added to the agent.
 - Some useful commands to remember.
 
-```fish
+```shell
 ssh-agent
 ssh-add ~/.ssh/id_rsa
 ```
@@ -97,21 +102,29 @@ ssh-add ~/.ssh/id_rsa
 ### Troubleshooting a `cap` deployment
 
 🚨  For simplisty and peace of mind,
+
 1. make sure both `asdf` and `rvm` are **both** using the same version of ruby
 2. make sure [bundler](http://bundler.io) has been install for both rubies, ie. for asdf and rvm 
-```
+
+```shell
 gem install bundler
 ```
+
 3. Make rvm is the same version on both development, ie. local and on prod.
-```
+
+```shell
 rvm get head
 ```
 
+<a id="useful-links"></a>
+
 ### Useful Links
+
 - [Gist - Deploying with Capistrano](https://gist.github.com/eaconde/ecbc63d4ab4699fdd7fd)
 
+<a id="working-with-the-rails-console"></a>
 
-## Working in the rails console
+## Working with the rails console
 
 To find an article using the rails console
 
@@ -121,19 +134,19 @@ Article.find_by_slug(‘please-delete’)
 
 To start the rails console in a production environment
 
-```
+```shell
 rails console production
 ```
 
 To find out what ENV vars are set
 
-```
+```ruby
 puts ENV.keys
 ```
 
 To print the details of a User model
 
-```
+```ruby
 User.find(1)
 ```
 
@@ -146,11 +159,13 @@ u.update :confirmed => "false"
 u.save
 ```
 
+<a id="troubleshooting-postgresql"></a>
+
 ## Troubleshooting PostgreSQL
 
 To test if local database connections can be made
 
-```fish
+```shell
 psql -d postgres -U [mr_fancy_pants_user] -h localhost
 ```
 
@@ -166,7 +181,7 @@ To restore a Postgresql database from a `.sql` file
 
 > Make sure the below command is run as the `postgres` user on the sytem
 
-```fish
+```shell
 psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
 ```
 
@@ -174,56 +189,61 @@ psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
 
 To print the status of migrations, ie **UP** or **DOWN**
 
-```fish
+```shell
 bundle exec rake db:migrate:status
 ```
 
 To roll back one migration
 
-```fish
+```shell
 bundle exec rake db:rollback STEP=1
 ```
 
-<a href="working-with-rake"></a>
+<a id="working-with-rake"></a>
 
 ## Working with `rake`
 
 To display a list of all `rake` tasks for a given project
 
-```
+```shell
 bundle exec rake -T
 ```
 
 To clear the log files
 
-```
+```shell
 bundle exec rake log:clear
 ```
 
 To print a list enviroment settings such as the JS runtime be used
 
-```
+```shell
 rake about
 ```
 
-<a href="randoms"></a>
+<a id="randoms"></a>
 
 ## Randoms
 
-To allow / parse HTML tags in the body of a blog post
-> use the `sanitize` method
+To allow / parse HTML tags in the body of a blog post use the `sanitize` method
 
 > ⚠️ Cookies can only store 4K of data
 
 To kill a local rails server
 
-```fish
+```shell
 lsof -wni tcp:3000
 kill -9 PID
 ```
 
+<a id="useful-links"></a>
+
 ## Useful links
+
 - [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
+<a id="todos"></a>
+
 ## TODO
-- [x] ~~~create a TOC for this document~~~
+
+- [x] ~~create a TOC for this document~~
