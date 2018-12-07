@@ -172,7 +172,7 @@ To remove border radius from a navbar, [see](https://stackoverflow.com/questions
 
 ## IRC
 
-To show a an IRC users activity in the #rubyonrails channel
+To show a an IRC users activity in the #rubyonrails channel on freenode
 
 ```url
 http://logs.ryanbigg.com/p/$USER/activity
