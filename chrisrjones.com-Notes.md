@@ -47,7 +47,7 @@ To set the default Ruby version using rvm
 rvm --default use [MAJOR.MINOR.PATCH]
 ```
 
-To upgrade rvm from rvm 1.29.4, GPG key may require importing along with addtional commands
+To upgrade rvm from rvm 1.29.4, GPG keys may require importing along with addtional commands
 
 ```shell
 # print current version of rvm
