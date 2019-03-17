@@ -245,6 +245,16 @@ For more information on scaffolding a mix application [see](https://stackoverflo
 
 ## Working with Phoenix framework
 
+### Update March 17 2019
+
+To generate an Elixir > Phoenixframework, ie. Phoenix 1.4 project
+
+```shell
+mix phx.new --app blog \
+Blog Article articles title:string \
+--no-webpack --no-html
+```
+
 <a id="random-notes"></a>
 
 ### Random Notes
@@ -273,6 +283,7 @@ mix phx.gen.json Blog Article articles title:string
 > ⚠️ the context name must be capitalized; i.e. Blog
 - Article - schema
 - articles - table_name
+
 
 <a id="other-useful-links"></a>
 
