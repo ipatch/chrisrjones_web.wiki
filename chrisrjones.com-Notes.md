@@ -51,6 +51,17 @@ rails destroy migration [MIGRATION_NAME]
 
 > **[MIGRATION_NAME]** refers to the name of the migration file to destroy without the preprended timestap attached to the beginning of the migration file.
 
+⚠️ When running the below command references empty / no file migrations then run the below command to remove orphan migrations.
+
+```shell
+rake db:migrate:status
+env RAILS_ENV=production rake db:migrate:status
+```
+
+```shell
+rake db:migrate:reset
+```
+
 <a id="general-notes"></a>
 
 ## General Notes
