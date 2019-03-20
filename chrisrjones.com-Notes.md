@@ -31,6 +31,26 @@ Some scaffold API endpoints derived from the current app
 |PUT /articles/:id |Update an article                      |
 |DELETE /articles/:id | Delete an article and its children |
 
+## Deleting erronous migrations
+
+At some point or another, an erroneous ie. an unneeded migration will be created, but for whatever reason will not be required by an app. It can be useful to know how to delete an unecessary migration for a rails app.
+
+### In short
+
+1. Rollback all migrations for the app
+
+```shell
+rake db:migrate VERSION=0
+```
+
+2. Delete / destroy the unecessary migration using the `rails destroy` command.
+
+```shell
+rails destroy migration [MIGRATION_NAME]
+```
+
+> **[MIGRATION_NAME]** refers to the name of the migration file to destroy without the preprended timestap attached to the beginning of the migration file.
+
 <a id="general-notes"></a>
 
 ## General Notes
