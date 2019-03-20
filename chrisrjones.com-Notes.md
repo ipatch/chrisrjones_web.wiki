@@ -50,15 +50,14 @@ rvm --default use [MAJOR.MINOR.PATCH]
 To upgrade rvm from rvm 1.29.4, GPG keys may require importing along with addtional commands
 
 ```shell
-# print current version of rvm
-rvm version
+rvm version # print current version of rvm
 curl -sSL https://get.rvm.io | bash -s stable
-# key may require manual import due GPG version issues
-command curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+command curl -sSL https://rvm.io/mpapis.asc | gpg --import - # key may require manual import due GPG version issues
 command curl -sSL https://rvm.io/pkuczynski.asc | gpg --import -
 ```
 
 <a id="deploy-with-capistrano"></a>
+
 ## Deploying with Capistrano
 
 > ⚠️When deploying multiple rails apps using cap in conjunction with [this](https://github.com/platanus/capistrano3-nginx) & [this](https://github.com/seuros/capistrano-puma) make certain that the proper **hostnames** / **domain names** are set in the `nginx_conf.erb` to save sanity 👩‍⚕️
@@ -186,7 +185,7 @@ To print the type of connection being made once inside the `psql` monitor
 \conninfo
 ```
 
-### Postgresql - _restoring a DB from a `.sql` file_
+### Postgresql > _restoring a DB from a `.sql` file_
 
 To restore a Postgresql database from a `.sql` file
 
@@ -195,6 +194,28 @@ To restore a Postgresql database from a `.sql` file
 ```shell
 psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
 ```
+
+#### Restoring a Postgres DB from a sql file #2
+
+If possible _drop_ the database completely using the rake tasks provided by rails
+
+```shell
+rake d:drop:all
+```
+
+Setup and intialize a fresh database _DB_ using rake
+
+```shell
+rake db:create:all --trace
+```
+
+Import the _sql_ file containing the data for the rails app / _DB_
+
+```shell
+psql -U [DB_USERNAME] -h [HOSTNAME] -d [DB_NAME] -f [/PATH/TO/BKUP/SQL/FILE]
+```
+
+> [HOSTNAME] is typically `-h localhost`
 
 ## Working with migrations
 

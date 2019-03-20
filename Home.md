@@ -1,5 +1,3 @@
-<!-- boo -->
-
 👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈
 
 <a id="ruby-notes"></a>
@@ -263,6 +261,21 @@ sudo -u postgres createuser <userName>
 <a id="postgres-tshooting"></a>
 
 ### Postgres troubleshooting
+
+If **psql** complains about **libreadline** on macOS, more than likely postgres was built against a different version of readline that is currently installed.  A typical error message looks like
+
+```shell
+dyld: Library not loaded: /usr/local/opt/readline/lib/libreadline.6.dylib
+Referenced from: /usr/local/bin/psql
+Reason: image not found
+Abort trap
+```
+
+To get around the above mentioned error message symlink the newer version of **libreadline** to the previous version of **libreadline**
+
+```shell
+ln -sf ./libreadline.8.0.dylib ./libreadline.7.dylib
+```
 
 _psql: FATAL:  Peer authentication failed for user_  [see 🙈](https://stackoverflow.com/a/21889759/708807)
 
