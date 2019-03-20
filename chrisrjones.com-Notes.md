@@ -18,7 +18,7 @@
 
 ## Experimenting with creating an API
 
-Some scaffold API endpoints for the current app
+Some scaffold API endpoints derived from the current app
 
 |Endpoint          |                          Functionality|
 |------------------|--------------------------------------:|
