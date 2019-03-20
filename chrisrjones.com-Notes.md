@@ -14,6 +14,23 @@
 - [Useful Links](#useful-links)
 - [TODOs](#todos)
 
+<a id="exp-with-creating-an-api"></a>
+
+## Experimenting with creating an API
+
+Some scaffold API endpoints for the current app
+
+|Endpoint          |                          Functionality|
+|------------------|--------------------------------------:|
+|POST /signup      |Signup                                 |
+|POST /auth/login  |Login                                  |
+|GET /auth/logout  |Logout                                 |
+|GET /articles     |List all articles                      |
+|POST /articles    |Create a new article                   |
+|GET /articles:id  |Get an article                         |
+|PUT /articles/:id |Update an article                      |
+|DELETE /articles/:id | Delete an article and its children |
+
 <a id="general-notes"></a>
 
 ## General Notes
