@@ -62,6 +62,14 @@ env RAILS_ENV=production rake db:migrate:status
 rake db:migrate:reset
 ```
 
+To **stop** a single rails application that is running on a remote server with a local command
+
+```shell
+cap production puma:stop
+```
+
+The above command will stop a single rails app via the puma reverse proxy web server while still allowing the other rails based applications to run on the server.
+
 <a id="general-notes"></a>
 
 ## General Notes
