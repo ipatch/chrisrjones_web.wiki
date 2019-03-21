@@ -31,6 +31,11 @@ Some scaffold API endpoints derived from the current app
 |PUT /articles/:id |Update an article                      |
 |DELETE /articles/:id | Delete an article and its children |
 
+### Useful tidbits for building APIs using rails
+
+- CSRF must be disabled when using rails as an API
+- HTTP based APIs are stateless, thus cookies, and sessions must be disabled.
+
 ## Deleting erronous migrations
 
 At some point or another, an erroneous ie. an unneeded migration will be created, but for whatever reason will not be required by an app. It can be useful to know how to delete an unecessary migration for a rails app.
