@@ -36,6 +36,32 @@ Some scaffold API endpoints derived from the current app
 - CSRF must be disabled when using rails as an API
 - HTTP based APIs are stateless, thus cookies, and sessions must be disabled.
 
+## Restoring a Postgres database from a SQL file
+
+⚠️ From my experience do not run migrations on the database before importing data from a SQL file, as dumping the database to a SQL can contain the steps to perform the migrations, thus creating uneeded drama. 🎭
+
+To restore a Postgres database from a SQL file for use with a rails app the following steps need to happen,
+
+```shell
+rake db:drop --all
+rake db:create:all --trace
+cat /path/to/file.sql | psql [DB_NAME]
+```
+
+> 🚨 make certain migrations have not been applied after creating the DB in question.
+
+To check the status of migrations
+
+```shell
+rake db:migrate:status
+```
+
+⚠️ If whatever reason the `./db/schema.rb` file does properly reflect the structure of the database that had SQL data imported into it, then the `./db/schema.rb` file can be updated to reflect the structure of the database.
+
+```shell
+rake db:schema:dump
+```
+
 ## Deleting erronous migrations
 
 At some point or another, an erroneous ie. an unneeded migration will be created, but for whatever reason will not be required by an app. It can be useful to know how to delete an unecessary migration for a rails app.
