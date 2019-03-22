@@ -44,7 +44,12 @@ Some scaffold API endpoints derived from the current app
 
 ### ⚠️ Update March 22 2019
 
-To avoid running into issues where migrations can not be ran because a SQL file contains the schema of a database, and when importing the data from a SQL file into a database that will eventually be used with a rails app, the migrations can not be run against the database because the SQL already kindof sortof performed migrations on the database.  In my perfect world, I'd much prefer to create an empty database, perform the migrations for the database using a **rake** task, and then import the backed up data for the database using **psql**, and this can be achieved.
+To avoid running into issues where migrations can not be ran because a _SQL file_ contains the schema of a database, and when importing the data from a _SQL file_ into a database that will eventually be used with a rails app, the migrations can not be run against the database because the _SQL file_ already kindof sortof performed migrations on the database when using **cat** with **psql** to bring the data in from the _SQL file_.  In my perfect world, I'd much prefer to create an empty database, perform the migrations for the database using a **rake** task, and then import the backed up data for the database using **psql**, which can be achieved, with the below steps.
+
+#### Useful Links
+
+- [**postgresql.org** > working with **pg_dump**](https://www.postgresql.org/docs/10/app-pgdump.html)
+- [**stackexchange** > getting help with postgres](https://dba.stackexchange.com/a/57114/63173)
 
 ```shell
 echo "dump JUST data from a pg database
