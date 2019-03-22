@@ -2,6 +2,8 @@
 
 ## Contetns
 
+- [Experimenting with creating an API](#exp-with-creating-an-api)
+- [Restoring a Postgres database from a SQL file](#restore-postgres-db-from-sql-file)
 - [General Notes](#general-notes)
 - [File Uploads](#file-uploads)
 - [Deploying With Capistrano](#deploying-with-capistrano)
@@ -36,7 +38,29 @@ Some scaffold API endpoints derived from the current app
 - CSRF must be disabled when using rails as an API
 - HTTP based APIs are stateless, thus cookies, and sessions must be disabled.
 
+<a id="restore-postgres-db-from-sql-file"></a>
+
 ## Restoring a Postgres database from a SQL file
+
+### ⚠️ Update March 22 2019
+
+To avoid running into issues where migrations can not be ran because a SQL file contains the schema of a database, and when importing the data from a SQL file into a database that will eventually be used with a rails app, the migrations can not be run against the database because the SQL already kindof sortof performed migrations on the database.  In my perfect world, I'd much prefer to create an empty database, perform the migrations for the database using a **rake** task, and then import the backed up data for the database using **psql**, and this can be achieved.
+
+```shell
+echo "dump JUST data from a pg database
+pg_dump --verbose --dbname=[DB_NAME] --data-only --blobs --file=/path/to/file-without-schema-def.sql
+
+echo "destroy then create fresh db for rails app
+rake db:drop --all; rake db:create:all --trace
+
+echo "run migrations on rails DB then check status of migrations"
+rake db:migrate; rake db:migrate:status
+
+echo "import data from sql file NOT containing schema defs
+cat /path/to/file.sql | psql [DB_NAME]
+```
+
+> I used **echo** for commenting rather than using **#** because `#` trips up my code folding in (n)vim
 
 ⚠️ From my experience do not run migrations on the database before importing data from a SQL file, as dumping the database to a SQL can contain the steps to perform the migrations, thus creating uneeded drama. 🎭
 
