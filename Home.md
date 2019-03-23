@@ -1,12 +1,23 @@
 👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈
 
+<a id="contents"></a>
+
+## Contents
+
+- [Ruby Notes](#ruby-notes)
+- [Preamble > Text Editor](#preamble)
+- [Syntax checking a Ruby file `.rb`](#linting-ruby-file)
+- [Working with RubyGems](#working-with-rubygems)
+- [Rails Notes](#rails-notes)
+- [Working with Postgresql](#working-with-postgresql)
+
 <a id="ruby-notes"></a>
 
 ## Ruby Notes
 
 <a id="preamble"></a>
 
-### Preamble - Text Editor
+### Preamble > Text Editor
 
 > A big regret I have is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
 
@@ -20,7 +31,7 @@ To lint a ruby file for syntax errors, ie. kind of known as linting a ruby file
 ruby -c /path/to/mr-fancy-42-file.rb
 ```
 
-To syntax an embedded Ruby file, ie. an **erb** file commonly used with the rails templating engine
+To syntax an embedded Ruby file, ie. an **erb** file, commonly used with the rails templating engine
 
 1. Install **rails-erb-check**
 
@@ -28,7 +39,7 @@ To syntax an embedded Ruby file, ie. an **erb** file commonly used with the rail
 gem install rails-erb-check
 ```
 
-To syntax a `mr-fancy-42-template-file.html.erb`
+To syntax check an **erb** `mr-fancy-42-template-file.html.erb`
 
 ```shell
 rails-erb-check mr-fancy-42-template-file.html.erb
@@ -38,7 +49,7 @@ rails-erb-check mr-fancy-42-template-file.html.erb
 
 ## Working with [RubyGems](https://rubygems.org)
 
-**gem** is an app for interfacing with ruby gems, ie. packaged ruby apps from [RubyGems](http://rubygems.org)
+A **gem** is an app for interfacing with ruby gems, ie. packaged ruby apps from [RubyGems](http://rubygems.org)
 
 To list locally installed gems on the system
 
@@ -76,7 +87,7 @@ To read documenation for a particular gem, ie. **rails** or **sinatra**
 ri rails
 ```
 
-To view documentation for installed RubyGems installed for paritcular version of Ruby installed on the sytem in a web browser
+To view documentation for a particular version of an installed gem on the sytem in a web browser
 
 ```shell
 gem server
