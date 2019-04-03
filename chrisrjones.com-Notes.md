@@ -52,16 +52,16 @@ To avoid running into issues where migrations can not be ran because a _SQL file
 - [**stackexchange** > getting help with postgres](https://dba.stackexchange.com/a/57114/63173)
 
 ```shell
-echo "dump JUST data from a pg database
+echo "dump JUST data from a pg database"
 pg_dump --verbose --dbname=[DB_NAME] --data-only --blobs --file=/path/to/file-without-schema-def.sql
 
-echo "destroy then create fresh db for rails app
+echo "destroy then create fresh db for rails app"
 rake db:drop --all; rake db:create:all --trace
 
 echo "run migrations on rails DB then check status of migrations"
 rake db:migrate; rake db:migrate:status
 
-echo "import data from sql file NOT containing schema defs
+echo "import data from sql file NOT containing schema defs"
 cat /path/to/file.sql | psql [DB_NAME]
 ```
 
