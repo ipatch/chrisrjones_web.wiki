@@ -21,6 +21,12 @@
 
 > A big regret I have is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
 
+<a id="ruby-style-guidelines"></a>
+
+### Ruby Style Guidelines
+
+According to the Rubocop [README](https://github.com/rubocop-hq/ruby-style-guide#strings) single quotes are preferred over double quotes unless string interoplation is required.
+
 <a id="linting-ruby-file"></a>
 
 ### Syntax Checking Ruby and erb files
