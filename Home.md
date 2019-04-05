@@ -1,4 +1,4 @@
-👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈
+👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈 for a good time _chrisrjones_rails_ related notes.
 
 <a id="contents"></a>
 
