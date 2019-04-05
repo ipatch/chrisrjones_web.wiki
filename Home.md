@@ -37,7 +37,7 @@ To lint a ruby file for syntax errors, ie. kind of known as linting a ruby file
 ruby -c /path/to/mr-fancy-42-file.rb
 ```
 
-To syntax an embedded Ruby file, ie. an **erb** file, commonly used with the rails templating engine
+To syntax check an embedded Ruby file, ie. an **erb** file, commonly used with the rails templating engine
 
 1. Install **rails-erb-check**
 
