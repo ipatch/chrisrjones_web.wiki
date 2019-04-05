@@ -36,6 +36,12 @@ Some scaffold API endpoints derived from the current app
 - CSRF must be disabled when using rails as an API
 - HTTP based APIs are stateless, thus cookies, and sessions must be disabled.
 
+## Testing
+
+### Testing a rails API
+
+Prefer to use _request specs_ over _controller specs_ because _request specs_ test API endpoints.
+
 <a id="restore-postgres-db-from-sql-file"></a>
 
 ## Restoring a Postgres database from a SQL file
