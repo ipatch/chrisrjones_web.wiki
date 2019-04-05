@@ -8,8 +8,7 @@
 
 ### Rails
 
-- [rails 4 Notes](rails-4-Notes)
-- [rails 5 Notes](rails-5-Notes)
+- [rails 4 & 5 Notes](rails-Notes)
 - [chrisrjones.com Notes](chrisrjones.com-Notes)
 
 ## Erlang & Elixir

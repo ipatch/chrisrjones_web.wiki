@@ -57,6 +57,18 @@ rails-erb-check mr-fancy-42-template-file.html.erb
 
 A **gem** is an app for interfacing with ruby gems, ie. packaged ruby apps from [RubyGems](http://rubygems.org)
 
+To show the RubyGems version
+
+```shell
+gem -v
+```
+
+To update the installed gems on a system
+
+```shell
+gem update --system
+```
+
 To list locally installed gems on the system
 
 ```shell
@@ -73,12 +85,6 @@ To install a gem
 
 ```shell
 gem install rails
-```
-
-To update gems
-
-```shell
-gem update --system
 ```
 
 To check a `Gemfile` for syntax errors as stated above
@@ -99,57 +105,10 @@ To view documentation for a particular version of an installed gem on the sytem 
 gem server
 ```
 
-To print a list of all available versions of a ruby gem ie. downloadable version from rubygems.org
+💯 **USEFUL** To print a list of all available versions of a ruby gem ie. downloadable version from rubygems.org
 
 ```shell
-gem list [GEM_NAME] -ra
-```
-
-<a id="rails-notes"></a>
-
-## Rails Notes
-
-- rails defaults to the system encoding which is _UTF-8_ the majority of the time.
-- Generally it's a good idea to check and make sure databases have been created before trying to deploy a rails app.
-
-```shell
-rake db:create:all
-```
-
-To create a rails project without a test suite
-
-```shell
-rails new [project_name] -T
-```
-
-To delete a model
-
-```shell
-rails destroy model [model_name]
-```
-
-To run all the migrations for the DB
-
-```shell
-rake db:migrate
-```
-
-To show the status of the migrations, ie. whether they have been applied or not
-
-```shell
-rake db:migrate:status
-```
-
-To rollback one migration
-
-```shell
-rake db:rollback
-```
-
-To clear the contents of the DB
-
-```shell
-rake db:reset
+gem list -ra [GEM_NAME]
 ```
 
 <a id="working-with-postgresql"></a>
