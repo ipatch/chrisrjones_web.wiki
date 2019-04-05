@@ -9,8 +9,6 @@
 - [Deploying With Capistrano](#deploying-with-capistrano)
 - [Working in the rails console](#working-in-the-rails-console)
 - [Troubleshooting PostgreSQL](#troubleshooting-postgresql)
-  - [PostgreSQL **Restoring a DB**](#postgresql-restoring-a-db)
-- [Working with Migrations](#working-with-migrations)
 - [Working with `rake`](#working-with-rake)
 - [Randoms](#randoms)
 - [Useful Links](#useful-links)
@@ -303,50 +301,6 @@ To print the type of connection being made once inside the `psql` monitor
 
 ### Postgresql > _restoring a DB from a `.sql` file_
 
-To restore a Postgresql database from a `.sql` file
-
-> Make sure the below command is run as the `postgres` user on the sytem
-
-```shell
-psql [mr_fancy_database_name] < [mr_fancy_database_sql_file.sql]
-```
-
-#### Restoring a Postgres DB from a sql file #2
-
-If possible _drop_ the database completely using the rake tasks provided by rails
-
-```shell
-rake d:drop:all
-```
-
-Setup and intialize a fresh database _DB_ using rake
-
-```shell
-rake db:create:all --trace
-```
-
-Import the _sql_ file containing the data for the rails app / _DB_
-
-```shell
-psql -U [DB_USERNAME] -h [HOSTNAME] -d [DB_NAME] -f [/PATH/TO/BKUP/SQL/FILE]
-```
-
-> [HOSTNAME] is typically `-h localhost`
-
-## Working with migrations
-
-To print the status of migrations, ie **UP** or **DOWN**
-
-```shell
-bundle exec rake db:migrate:status
-```
-
-To roll back one migration
-
-```shell
-bundle exec rake db:rollback STEP=1
-```
-
 <a id="working-with-rake"></a>
 
 ## Working with `rake`
@@ -388,7 +342,7 @@ kill -9 PID
 
 ## Useful links
 
-- [treehouse - A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
+- [treehouse > A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
 <a id="todos"></a>
 
