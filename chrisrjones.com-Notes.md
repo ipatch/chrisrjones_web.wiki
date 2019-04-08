@@ -36,6 +36,8 @@ Some scaffold API endpoints derived from the current app
 - CSRF must be disabled when using rails as an API
 - HTTP based APIs are stateless, thus cookies, and sessions must be disabled.
 
+rails version 5 disables _autoloading_ in production because of thread safety, so creating domain netural code / logic can be put within a **app/lib** directory to house _domain netural_ logic.
+
 ## Testing
 
 ### Testing a rails API
