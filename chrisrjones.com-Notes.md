@@ -1,6 +1,6 @@
 <a id="contents"></a>
 
-## Contetns
+## Contents
 
 - [Experimenting with creating an API](#exp-with-creating-an-api)
 - [Restoring a Postgres database from a SQL file](#restore-postgres-db-from-sql-file)
@@ -39,6 +39,8 @@ Some scaffold API endpoints derived from the current app
 rails version 5 disables _autoloading_ in production because of thread safety, so creating domain netural code / logic can be put within a **app/lib** directory to house _domain netural_ logic.
 
 All code contained within **app** is _auto-loaded_ in development and _eager-loaded_ in production.
+
+_Serializers_ in the scope of working with APIs allow for custom representations of JSON responses. 👍
 
 ## Testing
 
