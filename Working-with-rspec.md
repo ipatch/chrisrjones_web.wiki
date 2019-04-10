@@ -1,13 +1,13 @@
 ## Notes
 
-- RSpec isn’t included in a default rails application.
+- RSpec is not included in a default rails application.
 
-To setup rspec and friends 👫 to work a bundled ruby application add the below gems to the project's `Gemfile`
+To setup RSpec and friends 👫 to work with a bundled ruby application add the below gems to the project's `Gemfile`
 
 ```ruby
 group :development, :test do
   gem “rspec-rails”, “~> 3.1.0”
-  gem “factory_girl_rails”, “~> 4.4.1”
+  gem “factory_bot_rails”, “~> 4.4.1”
 end
 
 group :test do
@@ -19,7 +19,7 @@ group :test do
 end
 ```
 
-To install rspec within the bundled project
+To install RSpec within the bundled project
 
 ```shell
 rails generate rspec:install
@@ -31,9 +31,11 @@ To test connectivity with the databases set-up in the `config/database.yml` run 
 bin/rake db:create:all
 ```
 
+<a id="rspec-configuration"></a>
+
 ## RSpec Configuration
 
-The below command will setup rspec within a rails application / project
+The below command will setup RSpec within a rails project
 
 ```shell
 rails g rspec:install
@@ -42,10 +44,10 @@ rails g rspec:install
 To run the current tests in the test suite
 
 ```shell
-rspec spec
+bundle exec rspec
 ```
 
-To install the binstubs for Rspec
+To install the _binstubs_ for Rspec
 
 ```shell
 bundle binstubs rspec-core
