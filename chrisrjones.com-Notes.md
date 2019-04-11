@@ -144,6 +144,18 @@ The above command will stop a single rails app via the puma reverse proxy web se
 
 ## General Notes
 
+To conditional load logic if the Rails environment is either _development_ or _production_ in a view **erb** template file
+
+```ruby
+<% if Rails.env.production? %>
+<!-- hold on to your production butts -->
+<% elsif Rails.env.development? %>
+<!-- hold on to your develpoment butts -->
+<% end %>
+```
+
+> The same logic can be applied to a standard **.rb** file, just drop the opening `<%` and closing `%>` **erb** tags.
+
 To migrate a rails app to use a **Node.js** runtime
 
 1. Edit the `boot.rb` file accordingly
