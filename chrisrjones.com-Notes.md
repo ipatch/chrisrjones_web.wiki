@@ -3,6 +3,7 @@
 ## Contents
 
 - [Experimenting with creating an API](#exp-with-creating-an-api)
+- [Testing](#testing)
 - [Restoring a Postgres database from a SQL file](#restore-postgres-db-from-sql-file)
 - [General Notes](#general-notes)
 - [File Uploads](#file-uploads)
@@ -42,7 +43,21 @@ All code contained within **app** is _auto-loaded_ in development and _eager-loa
 
 _Serializers_ in the scope of working with APIs allow for custom representations of JSON responses. 👍
 
+<a id="testing"></a>
+
 ## Testing
+
+### Working with RSpec
+
+When reading a spec file and the file contains a `#validations'` whatever, the spec file is calling a instance of an object.
+
+```ruby
+describe '#validations' do
+  it...
+    expect(...
+  end
+end
+```
 
 ### Testing a rails API
 
