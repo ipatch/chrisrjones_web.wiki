@@ -159,6 +159,24 @@ The above command will stop a single rails app via the puma reverse proxy web se
 
 ## General Notes
 
+To upgrade a **Ruby** version for the app, ie. to upgrade Ruby 2.6.2 to version 2.6.3, edit the following files
+
+```shell
+README.md
+./cap/deploy.rb
+./Gemfile
+./Capfile
+```
+
+- Setup the environment
+
+```shell
+rvm install ruby 2.6.3
+rvm use 2.6.3
+cd /path/to/chrisrjones_rails
+bundle
+```
+
 To conditional load logic if the Rails environment is either _development_ or _production_ in a view **erb** template file
 
 ```ruby
