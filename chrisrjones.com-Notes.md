@@ -155,6 +155,53 @@ cap production puma:stop
 
 The above command will stop a single rails app via the puma reverse proxy web server while still allowing the other rails based applications to run on the server.
 
+<a id="performance-profiling"></a>
+
+## Performance & Profiling
+
+In short, Ruby manages objects more efficiently using **jemalloc** than standard **malloc(3)** provided by most systems.
+
+On a Debian Linux box install **jemalloc** with the below command
+
+```shell
+sudo apt update;
+sudo apt install libjemalloc-dev
+```
+
+After **jemalloc** Ruby will require to be compiled with **jemalloc** support.
+
+```shell
+rvm reinstall 2.6.3 -C --with-jemalloc
+```
+
+Then verify the install Ruby has **jemalloc** support compiled into it.
+
+```shell
+ruby -r rbconfig -e "puts RbConfig::CONFIG['MAINLIBS']"
+```
+
+Some useful benchmarking commands for profiling a rails app
+
+> Make sure the below two lines are in the apps **Gemfile**
+
+```ruby
+gem 'memory_profiler'
+gem 'derailed_benchmarks'
+```
+
+```shell
+echo "Determine the total amount of memory used by a bundled ruby app"
+bundle exec derailed bundle:mem
+echo "print a list of total objects allocated by various gems"
+bundle exec derailed bundle:objects
+echo "test memory performance over time, and memory leaks"
+env TEST_COUNT=20_000 bundle exec derailed exec perf:mem_over_time
+echo "check apps performance & speed"
+bundle exec derailed exec perf:ips
+```
+
+None of the above profiling and performance notes we not be possible without the follow [medium article](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3) 🙏
+
 <a id="general-notes"></a>
 
 ## General Notes
