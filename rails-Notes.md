@@ -59,6 +59,22 @@
 - rails defaults to the system encoding which is _UTF-8_ the majority of the time.
 - Generally it's a good idea to check and make sure databases have been created before trying to deploy a rails app.
 
+### rails > working with _erb_
+
+to put a multiline comment in a `.html.erb` file
+
+```ruby
+<% if false %>
+  multiline
+  comment
+  in an erb template file
+<% end %>
+```
+
+```ruby
+<%-# single line erb comment -%>
+```
+
 ### rails version 5 Notes
 
 > Rails version 5 has migrated from using `rake` to `rails`

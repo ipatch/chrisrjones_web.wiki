@@ -200,7 +200,7 @@ echo "check apps performance & speed"
 bundle exec derailed exec perf:ips
 ```
 
-None of the above profiling and performance notes we not be possible without the follow [medium article](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3) 🙏
+None of the above profiling and performance notes would be here if not for the following [medium article](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3) 🙏
 
 <a id="general-notes"></a>
 
