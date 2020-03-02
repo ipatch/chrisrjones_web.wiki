@@ -238,6 +238,9 @@ sudo -u postgres createuser <userName>
 
 ### Postgres troubleshooting
 
+- _troubleshoot_ `lock file "postmaster.pid" already exists` [search](https://duckduckgo.com/?q=lock+file+"postmaster.pid"+already+exists&t=vivaldi&ia=web)
+  - **TL;DR** kill the process `postmaster.pid` process listed in the `/usr/local/var/postgres/postmaster.pid` file.
+
 If **psql** complains about **libreadline** on macOS, more than likely postgres was built against a different version of readline that is currently installed.  A typical error message looks like
 
 ```shell
