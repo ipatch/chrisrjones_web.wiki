@@ -11,25 +11,27 @@
 - [Rails Notes](#rails-notes)
 - [Working with Postgresql](#working-with-postgresql)
 
-<a id="ruby-notes"></a>
 
 ## Ruby Notes
 
-<a id="preamble"></a>
+<a id="ruby-notes"></a>
 
 ### Preamble > Text Editor
 
+<a id="preamble"></a>
+
 > A big regret I have is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
 
-<a id="ruby-style-guidelines"></a>
 
 ### Ruby Style Guidelines
 
+<a id="ruby-style-guidelines"></a>
+
 According to the Rubocop [README](https://github.com/rubocop-hq/ruby-style-guide#strings) single quotes are preferred over double quotes unless string interoplation is required.
 
-<a id="linting-ruby-file"></a>
-
 ### Syntax Checking Ruby and erb files
+
+<a id="linting-ruby-file"></a>
 
 To lint a ruby file for syntax errors, ie. kind of known as linting a ruby file
 
@@ -51,9 +53,18 @@ To syntax check an **erb** `mr-fancy-42-template-file.html.erb`
 rails-erb-check mr-fancy-42-template-file.html.erb
 ```
 
-<a id="working-with-rubygems"></a>
 
 ## Working with [RubyGems](https://rubygems.org)
+
+<a id="working-with-rubygems"></a>
+
+To install a specific gem for a specific bundle, ie. insert a gem into the local Gemfile with the version specified
+
+```shell
+bundle add [gem]
+```
+
+> open the the `Gemfile` and move to appropriate group if needed
 
 A **gem** is an app for interfacing with ruby gems, ie. packaged ruby apps from [RubyGems](http://rubygems.org)
 
