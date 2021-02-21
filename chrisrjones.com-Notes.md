@@ -1,6 +1,6 @@
-<a id="contents"></a>
-
 ## Contents
+
+<a id="contents"></a>
 
 - [Experimenting with creating an API](#exp-with-creating-an-api)
 - [Testing](#testing)
@@ -9,15 +9,15 @@
 - [File Uploads](#file-uploads)
 - [Deploying With Capistrano](#deploying-with-capistrano)
 - [Working in the rails console](#working-in-the-rails-console)
-- [Troubleshooting PostgreSQL](#troubleshooting-postgresql)
+- [working with PostgreSQL](#working-with-postgresql)
 - [Working with `rake`](#working-with-rake)
 - [Randoms](#randoms)
 - [Useful Links](#useful-links)
 - [TODOs](#todos)
 
-<a id="exp-with-creating-an-api"></a>
-
 ## Experimenting with creating an API
+
+<a id="exp-with-creating-an-api"></a>
 
 Some scaffold API endpoints derived from the current app
 
@@ -202,7 +202,7 @@ bundle exec derailed exec perf:ips
 
 None of the above profiling and performance notes would be here if not for the following [medium article](https://medium.com/rubyinside/how-we-halved-our-memory-consumption-in-rails-with-jemalloc-86afa4e54aa3) 🙏
 
-<a id="general-notes"></a>
+<a name="general-notes"></a>
 
 ## General Notes
 
@@ -387,9 +387,26 @@ u.update :confirmed => "false"
 u.save
 ```
 
-<a id="troubleshooting-postgresql"></a>
+## working with PostgreSQL
 
-## Troubleshooting PostgreSQL
+<a name="working-with-postgresql"></a>
+
+### feb 2021 updates
+
+<a name="feb-2021-updates"></a>
+
+When updating a rails app from ruby 2.6.x to 2.7.x using ruby provided by asdf, issues arrose when installing the `pg` gem
+
+to work around such issues i specified a path to a postgres config file
+
+```shell
+gem install pg -v 1.1.4 -- --with-pg-config=/usr/local/opt/postgresql@10/bin/pg_config
+```
+
+
+
+
+---
 
 To test if local database connections can be made
 
@@ -403,11 +420,9 @@ To print the type of connection being made once inside the `psql` monitor
 \conninfo
 ```
 
-### Postgresql > _restoring a DB from a `.sql` file_
+## Working with `rake`
 
 <a id="working-with-rake"></a>
-
-## Working with `rake`
 
 To display a list of all `rake` tasks for a given project
 
@@ -427,9 +442,9 @@ To print a list enviroment settings such as the JS runtime be used
 rake about
 ```
 
-<a id="randoms"></a>
-
 ## Randoms
+
+<a id="randoms"></a>
 
 To allow / parse HTML tags in the body of a blog post use the `sanitize` method
 
