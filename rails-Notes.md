@@ -1,15 +1,16 @@
-<a id="contents"></a>
 
 ## Contents
 
+<a id="contents"></a>
+
 - [General Notes](#general-notes)
-  - [rails > Naming Conventions](#rails-naming-conventions)
+  - [rails / Naming Conventions](#rails-naming-conventions)
 - [Benchmarking](#benchmarking)
 - [Rails Notes](#rails-notes)
 - [Useful Commands](#useful-commands)
-- [rails > Working with Databases](#rails-working-with-databases)
-  - [rails > working with DB migrations](rails-working-with-db-migrations)
-- [rails 5 > General Notes](#rails-5-general-notes)
+- [rails / Working with Databases](#rails-working-with-databases)
+  - [rails / working with DB migrations](rails-working-with-db-migrations)
+- [rails 5 / General Notes](#rails-5-general-notes)
 - [General Useful Links](#general-useful-links)
   - [Bootstrap](#bootstrap)
   - [file attachments](#file-attachments)
