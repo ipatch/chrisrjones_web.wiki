@@ -56,7 +56,36 @@ rails-erb-check mr-fancy-42-template-file.html.erb
 
 ### ruby notes / working with js runtimes
 
+<a id="ruby-notes-working-with-js-runtimes"></a>
+
 from what i understand execjs ruby library is provided by the rails gem, and is able to pick and choose a JS runtime to execute javascript code.
+
+<details>
+
+    <summary>
+    **first error**
+    </summary>
+
+    ```
+    >> require 'execjs'
+    Traceback (most recent call last):
+        12: from /home/capin/.rvm/gems/ruby-2.7.8/bin/ruby_executable_hooks:22:in `<main>'
+        11: from /home/capin/.rvm/gems/ruby-2.7.8/bin/ruby_executable_hooks:22:in `eval'
+        10: from /home/capin/.rvm/rubies/ruby-2.7.8/bin/irb:23:in `<main>'
+        9: from /home/capin/.rvm/rubies/ruby-2.7.8/bin/irb:23:in `load'
+        8: from /home/capin/.rvm/rubies/ruby-2.7.8/lib/ruby/gems/2.7.0/gems/irb-1.2.6/exe/irb:11:in `<top (required)>'
+        7: from (irb):1
+                    6: from /home/capin/.rvm/rubies/ruby-2.7.8/lib/ruby/2.7.0/rubygems/core_ext/kernel_require.rb:147:in `require'
+                    5: from /home/capin/.rvm/rubies/ruby-2.7.8/lib/ruby/2.7.0/rubygems/core_ext/kernel_require.rb:158:in `rescue in require'
+                    4: from /home/capin/.rvm/rubies/ruby-2.7.8/lib/ruby/2.7.0/rubygems/core_ext/kernel_require.rb:158:in `require'
+                    3: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs.rb:4:in `<top (required)>'
+                    2: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs.rb:5:in `<module:ExecJS>'
+                    1: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs/runtimes.rb:58:in `autodetect'
+                    ExecJS::RuntimeUnavailable (Could not find a JavaScript runtime. See https://github.com/rails/execjs for a list of available runtimes.)
+                    ```
+</details>
+
+the above error is thrown because the ruby interepter can not find a default js runtime to load because by default execjs looks for a predefined set of js runtimes, ie. node, jscore, and whatnot
 
 ## Working with [RubyGems](https://rubygems.org)
 
