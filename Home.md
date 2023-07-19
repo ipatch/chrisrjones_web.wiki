@@ -5,7 +5,7 @@
 ## Contents
 
 - [Ruby Notes](#ruby-notes)
-- [Preamble > Text Editor](#preamble)
+- [Preamble / Text Editor](#preamble)
 - [Syntax checking a Ruby file `.rb`](#linting-ruby-file)
 - [Working with RubyGems](#working-with-rubygems)
 - [Rails Notes](#rails-notes)
@@ -16,7 +16,7 @@
 
 <a id="ruby-notes"></a>
 
-### Preamble > Text Editor
+### Preamble / Text Editor
 
 <a id="preamble"></a>
 
@@ -319,7 +319,7 @@ MySQL socket location on a Debian system
 
 ## Useful Links
 
-- [**meetup** RubyFTW](https://www.meetup.com/RubyFTW-Fort-Worth-Ruby-User-Group/)
+- [**meetup** ~~RubyFTW~~ 🪦](https://www.meetup.com/RubyFTW-Fort-Worth-Ruby-User-Group/)
 - [**YouTube** rails to phoenix](https://www.youtube.com/watch?v=OxhTQdcieQE)
 - [**reddit** rails](https://www.reddit.com/r/rails/)
 - [**rubytapas** sreencasts 📹](https://www.rubytapas.com/)

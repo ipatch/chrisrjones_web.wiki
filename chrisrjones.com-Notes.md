@@ -49,7 +49,7 @@ _Serializers_ in the scope of working with APIs allow for custom representations
 
 ### Working with RSpec
 
-When reading a spec file and the file contains a `#validations'` whatever, the spec file is calling a instance of an object.
+When reading a spec file containing  `#validations'` whatever, the spec file is calling a instance of an object.
 
 ```ruby
 describe '#validations' do
@@ -73,8 +73,8 @@ To avoid running into issues where migrations can not be ran because a _SQL file
 
 #### Useful Links
 
-- [**postgresql.org** > working with **pg_dump**](https://www.postgresql.org/docs/10/app-pgdump.html)
-- [**stackexchange** > getting help with postgres](https://dba.stackexchange.com/a/57114/63173)
+- [**postgresql.org** / working with **pg_dump**](https://www.postgresql.org/docs/10/app-pgdump.html)
+- [**stackexchange** / getting help with postgres](https://dba.stackexchange.com/a/57114/63173)
 
 ```shell
 echo "dump JUST data from a pg database"
@@ -461,7 +461,7 @@ kill -9 PID
 
 ## Useful links
 
-- [treehouse > A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
+- [treehouse / A good post 👍 for creating slugs](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails)
 
 <a id="todos"></a>
 
