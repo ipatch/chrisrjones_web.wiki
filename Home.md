@@ -62,13 +62,8 @@ from what i understand execjs ruby library is provided by the rails gem, and is 
 
 <details>
 
-<summary>
+<summary><strong>first error</strong></summary>
 
-**first error**
-
-</summary>
-
-    ```
     >> require 'execjs'
     Traceback (most recent call last):
         12: from /home/capin/.rvm/gems/ruby-2.7.8/bin/ruby_executable_hooks:22:in `<main>'
@@ -84,7 +79,6 @@ from what i understand execjs ruby library is provided by the rails gem, and is 
                     2: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs.rb:5:in `<module:ExecJS>'
                     1: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs/runtimes.rb:58:in `autodetect'
                     ExecJS::RuntimeUnavailable (Could not find a JavaScript runtime. See https://github.com/rails/execjs for a list of available runtimes.)
-    ```
 
 </details>
 
