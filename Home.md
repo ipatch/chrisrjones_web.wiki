@@ -1,8 +1,9 @@
-👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈 for a good time _chrisrjones_rails_ related notes.
+👉 [click me](https://github.com/ipatch/crj.com/wiki/chrisrjones.com-Notes) 👈 for _chrisrjones_rails_ related notes.
 
-<a id="contents"></a>
 
 ## Contents
+
+<a id="contents"></a>
 
 - [Ruby Notes](#ruby-notes)
 - [Preamble / Text Editor](#preamble)
@@ -10,6 +11,7 @@
 - [Working with RubyGems](#working-with-rubygems)
 - [Rails Notes](#rails-notes)
 - [Working with Postgresql](#working-with-postgresql)
+
 
 
 ## Ruby Notes
@@ -21,7 +23,6 @@
 <a id="preamble"></a>
 
 > A big regret I have is not properly setting my text editor to use spaces for the various rails projects I worked on (╯°□°）╯︵ ┻━┻ ...that said, remember to set your text editor to use 2 _two_ spaces instead of tabs, others will appreciate ❤️
-
 
 ### Ruby Style Guidelines
 
@@ -53,6 +54,9 @@ To syntax check an **erb** `mr-fancy-42-template-file.html.erb`
 rails-erb-check mr-fancy-42-template-file.html.erb
 ```
 
+### ruby notes / working with js runtimes
+
+from what i understand execjs ruby library is provided by the rails gem, and is able to pick and choose a JS runtime to execute javascript code.
 
 ## Working with [RubyGems](https://rubygems.org)
 
