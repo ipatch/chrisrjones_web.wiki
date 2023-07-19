@@ -62,11 +62,11 @@ from what i understand execjs ruby library is provided by the rails gem, and is 
 
 <details>
 
-    <summary>
+<summary>
 
-    **first error**
+**first error**
 
-    </summary>
+</summary>
 
     ```
     >> require 'execjs'
