@@ -63,7 +63,9 @@ from what i understand execjs ruby library is provided by the rails gem, and is 
 <details>
 
     <summary>
+
     **first error**
+
     </summary>
 
     ```
@@ -82,7 +84,8 @@ from what i understand execjs ruby library is provided by the rails gem, and is 
                     2: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs.rb:5:in `<module:ExecJS>'
                     1: from /home/capin/.rvm/gems/ruby-2.7.8/gems/execjs-2.8.1/lib/execjs/runtimes.rb:58:in `autodetect'
                     ExecJS::RuntimeUnavailable (Could not find a JavaScript runtime. See https://github.com/rails/execjs for a list of available runtimes.)
-                    ```
+    ```
+
 </details>
 
 the above error is thrown because the ruby interepter can not find a default js runtime to load because by default execjs looks for a predefined set of js runtimes, ie. node, jscore, and whatnot
